@@ -1857,6 +1857,7 @@ def make_main_mcu(parent_uuid: str, sheet_uuid: str) -> None:
         30: "CAN_nCS", 31: "CAN_INT", 32: "STATUS_LED", 33: "GNSS_PWR_EN",
         34: "PWM_ESC1", 35: "PWM_ESC2", 36: "PWM_ESC3",
         37: "PWM_ESC4", 38: "PWM_ESC5", 39: "PWM_ESC6",
+        40: "PWM_ESC7",
     }
     info = ksa.get_symbol_info("MCU_RaspberryPi:RP2354B")
     assert info is not None
@@ -1901,16 +1902,16 @@ def make_main_mcu(parent_uuid: str, sheet_uuid: str) -> None:
         add_two_pin(sch, "Device:C", f"C{30 + k}", "100n", (160 + (k % 4) * 20, 145 + (k // 4) * 10),
                     "3V3" if k < 9 else "1V1", "GND",
                     "Capacitor_SMD:C_0402_1005Metric")
-    for index in range(1, 7):
+    for index in range(1, 8):
         reference = f"J{59 + index}"
         add_part(
             sch, "Connector_Generic:Conn_01x03", reference, f"ESC_PWM_{index}",
             (35.56 + (index - 1) * 35.56, 195.58),
             "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
         )
-        label_pin(sch, reference, "1", "CAN_GND")
-        label_pin(sch, reference, "2", "CAN_5V")
-        label_pin(sch, reference, "3", f"PWM_ESC{index}")
+        label_pin(sch, reference, "1", "CAN_5V")
+        label_pin(sch, reference, "2", f"PWM_ESC{index}")
+        label_pin(sch, reference, "3", "CAN_GND")
     add_two_pin(sch, "Device:C", "C42", "100n", (240, 165),
                 "3V3_ADC", "GND", "Capacitor_SMD:C_0402_1005Metric")
     add_power_flag(sch, "#FLG11", "VREG_AVDD", (220, 42))

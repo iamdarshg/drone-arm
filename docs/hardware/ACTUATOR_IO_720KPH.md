@@ -9,16 +9,22 @@ ESC remains on CAN-FD.
 
 ## Current resources
 
-The main Rev-B schematic already has six PWM nets and connectors:
+The main Rev-B schematic now has seven PWM nets and connectors:
 
-- J60–J65, PWM_ESC1–PWM_ESC6 on RP2354B GPIO34–GPIO39;
-- each current 1×03 connector is documented as pin 1 `CAN_GND`, pin 2
-  `CAN_5V`, pin 3 PWM;
-- RP2354B schematic symbol pins GPIO40–GPIO47 are marked ADC0–ADC7 and are
-  currently unallocated, but they are not included in the generated
-  `mcu_pinmap.json` and must be confirmed against the exact RP2354B package pin
-  table before assignment; and
+- J60–J66, PWM_ESC1–PWM_ESC7 on RP2354B GPIO34–GPIO39 plus GPIO40/ADC0 (pad 49)
+  for the seventh channel;
+- each 1×03 connector is documented as pin 1 `CAN_5V` (+5 V logic rail),
+  pin 2 PWM, pin 3 `CAN_GND`, matching the compact-board PWM header rework;
+- RP2354B schematic symbol pins GPIO41–GPIO47 are marked ADC1–ADC7 and remain
+  unallocated; GPIO40/ADC0 is now committed to PWM_ESC7. Remaining spare pins
+  must still be confirmed against the exact RP2354B package pin table before
+  assignment; and
 - the custom ESC command/telemetry path remains CAN-FD.
+
+Note: on RP2350/RP2354B the hardware PWM slices cover GPIO0–GPIO29 only, so the
+seven actuator outputs are driven from PIO/DMA (or the RP2350B PWM-capable pins
+if the footprint is re-mapped). GPIO34–GPIO40 are PIO-capable; the firmware
+timing budget in the "Extension to twelve command channels" section applies.
 
 For the six required feedback-equipped actuators, the area-minimal candidate is
 to retain J60–J65 and PWM GPIO34–GPIO39, repurpose each connector's current
@@ -30,10 +36,10 @@ physically tested.
 
 ## Extension to twelve command channels
 
-The MCU symbol exposes GPIO40–GPIO47 in addition to the six current PWM pins,
-so there are at most fourteen candidate pins in the immediate 34–47 range.
-That is a pin-count opportunity, not a confirmed channel allocation. Before
-claiming twelve simultaneous outputs:
+The MCU symbol exposes GPIO41–GPIO47 in addition to the seven current PWM pins
+(GPIO34–GPIO40), so there are at most fourteen candidate pins in the immediate
+34–47 range. That is a pin-count opportunity, not a confirmed channel
+allocation. Before claiming twelve simultaneous outputs:
 
 1. verify each pin's PWM/PIO alternate-function mapping, reset state, drive
    strength, and conflict with ADC, boot, debug, and board signals in the
@@ -51,8 +57,8 @@ claiming twelve simultaneous outputs:
 
 If twelve independent position-feedback streams are also required, twelve
 output pins alone do not satisfy the interface. GPIO46–GPIO47 are the only two
-pins in this tentative 34–47 expansion left after assigning GPIO34–GPIO45 to
-twelve outputs. The next design should compare a low-cost analog multiplexer
+pins left in this tentative 34–47 expansion after assigning GPIO34–GPIO45 to
+twelve outputs (GPIO34–GPIO40 are the seven committed channels). The next design should compare a low-cost analog multiplexer
 plus MCU ADC against a multi-channel external ADC, including conversion rate,
 settling, fault isolation, serial-bus contention, and cost. Do not use a
 general-purpose I/O expander or software serial PWM as the timing source for

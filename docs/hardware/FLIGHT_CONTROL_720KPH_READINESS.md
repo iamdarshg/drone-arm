@@ -37,9 +37,10 @@ The current Rev-B BOM and schematic identify:
   ±4000 °/s gyro and ±32 g accelerometer ranges;
 - one **LPS22DF** absolute-pressure barometer (U22);
 - one **Quectel LG77L** GNSS module (U30), a single receiver/antenna path;
-- six PWM outputs on RP2354B GPIO34–GPIO39; and
-- eight schematic MCU pins GPIO40–GPIO47 marked ADC0–ADC7, currently absent
-  from `mcu_pinmap.json` and available for an audited reassignment.
+- seven PWM outputs on RP2354B GPIO34–GPIO39 plus GPIO40/ADC0 (PWM_ESC7,
+  connector J66); and
+- seven schematic MCU pins GPIO41–GPIO47 marked ADC1–ADC7, available for an
+  audited reassignment (GPIO40/ADC0 is now committed to PWM_ESC7).
 
 The two IMUs provide useful range/noise diversity, but they share one PCB,
 mechanical mount, and thermal/vibration environment. They do not by themselves

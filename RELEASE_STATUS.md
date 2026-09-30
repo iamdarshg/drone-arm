@@ -93,6 +93,22 @@ demonstrate routing or electrical release.
   the pull-up/power pads have no legal 0.125 mm corridor without rip-up. These
   require interactive push-and-shove routing.
 
+## Seventh PWM actuator channel — 2026-09-30
+- Issue #20 requires a seventh independently commanded airframe-effector output.
+  The generated main schematic now exposes **PWM_ESC7** on RP2354B GPIO40/ADC0
+  (pad 49) with a new 1×03 header **J66** (`+5 V / PWM / GND`), alongside the
+  existing J60–J65 (PWM_ESC1–6). `tools/hardware/generate_rev_b_schematics.py`
+  is the source of the change and the main hierarchy regenerates with
+  **0 ERC violations**; the exported netlist confirms `PWM_ESC7` joins
+  `U10.49 (GPIO40/ADC0)` and `J66.2`.
+- `mcu_pinmap.json` and `ACTUATOR_IO_720KPH.md` are updated to seven channels.
+  Note that RP2350/RP2354B hardware PWM covers GPIO0–GPIO29 only, so the
+  actuator outputs are driven by PIO/DMA (GPIO34–GPIO40 are PIO-capable).
+- Not yet done for #20: the actuator power path (separate 6.0–8.4 V rail),
+  position feedback with stale/jam detection, the J66 footprint on the PCB
+  candidate, BOM/connector drawings, and bench validation. The 7th channel is a
+  schematic/interconnect change only at this point.
+
 ## Next release gates
 
 1. Reconcile each board's exact schematic, PCB, netlist, BOM, stackup, and

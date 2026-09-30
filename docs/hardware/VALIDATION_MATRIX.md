@@ -111,9 +111,10 @@ The following cannot be proven by KiCad and therefore remain release gates:
 
 The user requested an assessment for a 720 km/h design point and capacity for
 up to twelve standard PWM servo/ESC channels. The current board has two IMUs,
-one absolute-pressure barometer, one GNSS receiver, six PWM outputs, and eight
-unallocated GPIO/ADC pins in the MCU symbol; this is not yet proof of suitability
-for the higher-speed flight envelope. The requirements assessment is in
+one absolute-pressure barometer, one GNSS receiver, **seven** PWM outputs
+(PWM_ESC1–PWM_ESC7 on GPIO34–GPIO39 + GPIO40/ADC0, connectors J60–J66), and
+seven unallocated GPIO/ADC pins (GPIO41–GPIO47) in the MCU symbol; this is not
+yet proof of suitability for the higher-speed flight envelope. The requirements assessment is in
 `FLIGHT_CONTROL_720KPH_READINESS.md`; the 6/12-channel I/O and actuator power
 proposal is in `ACTUATOR_IO_720KPH.md`. The current main-board limit remains
 140 × 100 mm.
