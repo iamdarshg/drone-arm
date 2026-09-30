@@ -402,11 +402,17 @@ def main() -> None:
     parser.add_argument("--board", type=Path, required=True)
     parser.add_argument("--drc", type=Path, required=True)
     parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument(
+        "--nets",
+        default="",
+        help="optional comma-separated net-name substrings to route as a bounded batch",
+    )
     args = parser.parse_args()
 
     board = pcbnew.LoadBoard(str(args.board))
     drc = json.loads(args.drc.read_text(encoding="utf-8"))
     occupancy, bounds = build_occupancy(board)
+    net_filters = [value.strip().casefold() for value in args.nets.split(",") if value.strip()]
     issues = []
     for issue in drc.get("unconnected_items", []):
         items = issue.get("items", [])
@@ -414,6 +420,8 @@ def main() -> None:
             continue
         net_name = item_net(items[0]) or item_net(items[1])
         if not net_name:
+            continue
+        if net_filters and not any(token in net_name.casefold() for token in net_filters):
             continue
         first, second = items
         distance = math.hypot(

@@ -23,3 +23,5 @@ def test_reconciliation_preserves_existing_board_and_adds_every_usb_reference():
     assert "missing_references=0" in result.stdout
     assert "stale_references=0" in result.stdout
     assert "new_inside_edge_cuts=0" in result.stdout
+    assert "missing_schematic_paths=0" in result.stdout
+    assert "pin_set_mismatches=0" in result.stdout

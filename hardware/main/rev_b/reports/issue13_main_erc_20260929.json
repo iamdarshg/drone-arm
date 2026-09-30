@@ -1,0 +1,44 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-09-29T20:57:18+0530",
+    "kicad_version": "9.0.7",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/1aef5005-7133-4d76-81ba-175878f4fb26",
+            "violations": []
+        },
+        {
+            "path": "/Power and USB/",
+            "uuid_path": "/1aef5005-7133-4d76-81ba-175878f4fb26/d59e8a00-5abe-47b2-8f96-06720b9d48af",
+            "violations": []
+        },
+        {
+            "path": "/Redundant sensors/",
+            "uuid_path": "/1aef5005-7133-4d76-81ba-175878f4fb26/1ac01080-7131-4b81-b498-721970e03f32",
+            "violations": []
+        },
+        {
+            "path": "/RP2354B MCU/",
+            "uuid_path": "/1aef5005-7133-4d76-81ba-175878f4fb26/7a303a94-e964-458f-bca6-1be0374bae52",
+            "violations": []
+        },
+        {
+            "path": "/GNSS/",
+            "uuid_path": "/1aef5005-7133-4d76-81ba-175878f4fb26/c313739d-acb9-46b6-aa94-a347d8df4969",
+            "violations": []
+        },
+        {
+            "path": "/CAN interface/",
+            "uuid_path": "/1aef5005-7133-4d76-81ba-175878f4fb26/e15e774a-07d7-4e11-8cc3-0108104e8215",
+            "violations": []
+        },
+        {
+            "path": "/915 MHz RF/",
+            "uuid_path": "/1aef5005-7133-4d76-81ba-175878f4fb26/efa0f373-a692-4412-a2e8-7d4dacf42c20",
+            "violations": []
+        }
+    ],
+    "source": "main_rev_b.kicad_sch"
+}

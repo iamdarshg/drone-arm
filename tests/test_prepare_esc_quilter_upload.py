@@ -22,5 +22,9 @@ def test_flat_package_preserves_165mm_board_and_has_exact_parity():
     assert result.returncode == 0, result.stdout + result.stderr
     assert '"outline_exact_165mm": true' in result.stdout
     assert '"footprint_parity": true' in result.stdout
+    assert '"schematic_path_parity": true' in result.stdout
+    assert '"pin_set_parity": true' in result.stdout
+    assert '"schematic_path_mismatch_count": 0' in result.stdout
+    assert '"pin_set_mismatch_count": 0' in result.stdout
     assert '"source_layout_preserved": true' in result.stdout
     assert not [path for path in OUTPUT.iterdir() if path.is_dir()]

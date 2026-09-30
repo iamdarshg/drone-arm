@@ -1,54 +1,108 @@
-# PCB Final Release — Status
+# Rev-B Hardware Release Status
 
-Branch: `codex/pcb-final-release` (pushed to origin)
-Date: 2026-08-25
-KiCad: 9.0.7 CLI, FreeRouting 2.2.4
+**Date:** 2026-09-29
+**Branch:** `codex/esc-150mm-six-layer`
+**KiCad CLI:** 9.0.7
+**Release decision:** **HOLD — not safe to submit for fabrication or PCBA**
 
-## Final Board Status
+## Board outline and fresh DRC status
 
-| Metric | Main Rev-B | ESC Rev-B |
-|---|---|---|
-| ERC | **0 violations** ✅ | **0 violations** ✅ |
-| Shorts | **0** ✅ | **0** ✅ |
-| Clearance errors | **0** ✅ | **0** ✅ |
-| DRC warnings | 7 | 174 |
-| Unconnected nets | **47** | **499** |
-| Motor contract consumed | — | **12S rev A** ✅ |
-| Pin consistency test | **PASS** ✅ | — |
-| Electrical audit | — | **Done** ✅ |
+The flight-control board must remain at or below **140 × 100 mm**. The ESC
+must remain at or below **150 × 150 mm**. Larger 165 × 165 mm and 170 × 160 mm
+ESC experiments are not release candidates.
 
-## What was accomplished across all sessions
-1. Eliminated all real copper shorts on ESC (BATN↔PHASE_B vias, BATN↔5V pads)
-2. Fixed board-generator geometry defects (planes/via lattice alignment)
-3. Consumed 12S motor contract; full electrical audit committed
-4. Generated MCU pin map + automated pin-consistency test suite
-5. Routed CAN_5V/CAN_GND chains to J60–J65 headers and J2/F1/R3
-6. Ran FreeRouting on main board: 384/431 connections auto-routed
-7. Multiple scripted routing attempts documented (all approaches tested)
+| Board file | SHA-256 | Unconnected items | DRC violations | Result |
+|---|---|---:|---:|---|
+| `hardware/main/rev_b/main_rev_b_routed_clean.kicad_pcb` | `5B934A2E0CC8536975CD0D2DBD70D5A1DBD103390A01564A7CA4600B2EB611A5` | 20 | 129 | Fail |
+| `hardware/main/rev_b/main_rev_b_final.kicad_pcb` | `7AF36E85D84DD904510E7BF410F4D256C4FA7AF46B42564C81836A40CA41CF50` | 47 | 7 | Fail |
+| `hardware/main/rev_b/reports/main_rev_b_fr241_widthfix.kicad_pcb` (FreeRouting 2.4.1 pass + under-width RF_RESET_N repair) | see `reports/main_rev_b_fr241_widthfix_drc.json` | 19 | 0 (error severity) | Closest candidate |
+| `hardware/main/rev_b/reports/main_rev_b_105x75_compact_candidate.kicad_pcb` (103.5 × 70.7 mm compact rework) | see `reports/main_rev_b_105x75_compact_candidate_drc.json` | 31 | 0 | Compact candidate |
+| `hardware/esc/rev_b/esc_rev_b.kicad_pcb` | `9BDD634C06EFDA46463C14CCEC4EDEB8DB68155C119F3919E4B8BEA1405B5776` | 499 | 738 | Fail |
 
-## Why remaining routing requires interactive KiCad GUI
+All three reports were generated from the listed files with KiCad 9.0.7 on
+2026-09-29. Main reports:
 
-The remaining unconnected nets cannot be routed by automation:
+- `hardware/main/rev_b/reports/issue13_routed_clean_drc_20260929.json`
+- `hardware/main/rev_b/reports/issue13_final_drc_20260929.json`
 
-1. **FreeRouting crashes (OOM)** on the ESC board — 630 nets across 6 motor cells exceeds available system RAM (needs >512MB heap)
-2. **Scripted routing creates shorts** — the pcbnew Python API has no obstacle-avoidance capability; blind routes conflict with existing copper
-3. **Computer Use plugin** — the `@oai/sky` RPC fails after the first call due to AsyncLocalStorage context loss between node_repl invocations
+ESC report:
 
-The remaining nets are RF impedance-controlled traces, MCU power pins inside dense BGA fanout areas, and chassis connections that require an experienced designer using KiCad's interactive push-and-shove router.
+- `hardware/esc/rev_b/reports/issue13_root_drc_20260929.json`
 
-## Remaining net breakdown
+These counts include unconnected items separately from DRC violations. They
+must not be read as fabrication approval. The main-board design-intent audit
+also fails unrouted-net, RF-layer/via, and USB/CAN length-skew gates. The ESC
+150 mm audit demonstrates placement/footprint membership only; it does not
+demonstrate routing or electrical release.
 
-### Main Rev-B (47 total)
-RF section x15, MCU power (1V1/3V3) x8, sensor CS/INT x8, CHASSIS x3, CAN_INT x2, SENS_MOSI x2, GND x2, misc signals x8
+## Manufacturing status
 
-### ESC Rev-B (~499 total)
-DGND x76, BATN M1-M6 x52 each, 3V3 x54, 5V x19, AUX_GND x19, AUX_BATT x10, BATP x16 per cell, misc signals x50+
+- ERC and schematic connectivity checks are not substitutes for completed PCB
+  routing, current DRC, CAM, or physical qualification.
+- No current-revision Gerber/drill/centroid/BOM package has passed the guarded
+  PCBWay preflight. Existing older Gerbers do not match the present Rev-B
+  outlines.
+- The ESC stackup is inconsistent across the current PCB and architecture
+  documentation (six-layer 4 oz outer / 2 oz inner root PCB versus four-layer
+  4 oz outer / 1.5 oz inner documents). Freeze and obtain a fabricator quote
+  before release.
+- `docs/hardware/PCBWAY_PCBA_RELEASE.md` defines the required inputs, size
+  ceilings, low-cost guardrails, and package-generation gate. No outline growth
+  is accepted; compaction may be accepted only after all electrical and
+  mechanical checks pass again.
+- Physical gates in `docs/hardware/VALIDATION_MATRIX.md` remain unrun until
+  identified first-article hardware exists.
 
-## How to finish
-1. Open both boards in KiCad PCB Editor GUI
-2. Route ratsnest using push-and-shove router
-3. Run DRC: `& 'C:\Program Files\KiCad\9.0\bin\kicad-cli.exe' pcb drc -o <report> <board>`
-4. Target: 0 violations + 0 unconnected
-5. Then generate fabrication outputs per brief
+## Main-board routing attempt — 2026-09-30
+- FreeRouting 2.2.4 crashes on the main-board Specctra net (`Cannot invoke
+  Object.equals`), so FreeRouting 2.4.1 was used instead.
+- A 2.4.1 run on a copy of `main_rev_b_routed_clean.kicad_pcb` completed and,
+  after repairing two under-width `/RF_RESET_N` segments, produced
+  `reports/main_rev_b_fr241_widthfix.kicad_pcb` with **0 error-severity DRC
+  violations and 19 unconnected items** (down from 20). It is preserved as the
+  closest candidate; it is still not fabrication-ready.
+- The remaining 19 nets (MCU↔RF SPI/control, GNSS_RX, USB pair, 1V1/3V3) sit in
+  the dense RP2354B fanout and RF section. A clearance-aware grid A* script was
+  trialled but produced clearance/short violations and was discarded; the
+  remaining copper requires interactive push-and-shove routing.
 
-All repair scripts, probe tools, coordinate data, and obstacle maps are in `tools/hardware/` on this branch.
+## Compact 105 × 75 mm main candidate — 2026-09-30
+- `tools/hardware/rework_main_105x75_pwm.py` rebuilt the main board as a
+  closed **103.5 × 70.7 mm** envelope (within the user's 105 × 75 mm limit),
+  moved the CAN interface block, and installed six adjacent 1×03 PWM headers
+  J60–J65 (`+5V / PWM / GND` pin order) driven by RP2354B GPIO34–GPIO39.
+- Bulk routing was done with FreeRouting 2.4.1 (node-less net, fanout enabled),
+  then the canonical GND planes (F.Cu, B.Cu, In1.Cu) were restored with
+  `tools/hardware/add_gnd_zones.py` (solid pad connection) and refilled.
+- Result: `hardware/main/rev_b/reports/main_rev_b_105x75_compact_candidate.kicad_pcb`
+  with **0 DRC violations and 31 unconnected items**
+  (`main_rev_b_105x75_compact_candidate_drc.json`). This is the smallest
+  candidate and the best compact-board result; it is **not** fabrication-ready.
+- A follow-up FreeRouting 2.4.1 rip-up/optimizer run on the zone-less cut of the
+  same board (fanout + optimizer enabled, 60 passes) reduced the residual from
+  36 to 31; 14 under-width (0.187 mm) `/GND` Fanout tracks were widened back to
+  the 0.2 mm board minimum. FreeRouting's optimizer then stopped with 0 %
+  improvement, so 31 is the tooling plateau.
+- Remaining 31 items are RP2354B/QFN fanout and RF nets (3V3 ×7, VDD_CC112 ×4,
+  GND ×2, 1V1 ×2, RF_SCLK/nCS, CAN_MISO/nCS, ICM_INT1/nCS,
+  RP2354B SWDIO/XIN, SENS_SCLK/MOSI, BARO_SCL, U51_OSC2, CC_LNA_P,
+  CC1190_VDD15, GNSS_UART_RX_2V8, 3V3_SENS). FreeRouting's fanout escaped
+  496/591 SMD pins and could not fanout the rest; both the single-net and
+  multi-layer grid A* finishers (`route_main_net_astar.py`,
+  `finish_main_route.py`) report "no path" through the congested fanout because
+  the pull-up/power pads have no legal 0.125 mm corridor without rip-up. These
+  require interactive push-and-shove routing.
+
+## Next release gates
+
+1. Reconcile each board's exact schematic, PCB, netlist, BOM, stackup, and
+   board hash.
+2. Complete legal routing without violating current limits, clearances,
+   isolation, RF, differential-pair, Kelvin, and thermal constraints.
+3. Generate fresh ERC/DRC and design-intent reports from the exact release
+   files; resolve all open items and violations.
+4. Resolve MPN/sourcing and THT/manual assembly disposition; create and inspect
+   the exact PCBWay Gerber, drill, BOM, centroid, IPC-D-356, and assembly-note
+   package from those same files.
+5. Complete and archive the physical qualification matrix before flight
+   release.

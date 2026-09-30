@@ -1,0 +1,1435 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-08-30T20:26:22+0530",
+    "kicad_version": "9.0.7",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/e5cb1716-e47c-40b9-9ff0-8fb61a7554b3",
+            "violations": [
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol D701 [D_TVS]",
+                            "pos": {
+                                "x": 0.4826,
+                                "y": 1.1938
+                            },
+                            "uuid": "bcf0e521-c891-40f1-a69b-9f8a3b5aaa6c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol R1123 [CSS4J_4026R_L500F]",
+                            "pos": {
+                                "x": 0.3175,
+                                "y": 0.3556
+                            },
+                            "uuid": "147d0f31-6cf2-4342-b2c7-0cb993f6bb30"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol J1101 [Conn_01x02]",
+                            "pos": {
+                                "x": 0.4445,
+                                "y": 0.6985
+                            },
+                            "uuid": "4bc93188-0d98-4807-96ba-fd6cf1fa46c4"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol J1102 [Conn_01x03]",
+                            "pos": {
+                                "x": 0.4445,
+                                "y": 1.0541
+                            },
+                            "uuid": "a7e47392-4f70-47db-8b4e-2080450691e0"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol U1101 [DRV8353S]",
+                            "pos": {
+                                "x": 0.9017,
+                                "y": 0.7239
+                            },
+                            "uuid": "c1698395-df7a-4f07-9c92-c094b14bcff7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol Q1101 [IPTC014N10NM5]",
+                            "pos": {
+                                "x": 1.6002,
+                                "y": 0.6985
+                            },
+                            "uuid": "9ac522d3-f338-4b4d-bd56-87d18c5cce8e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol Q1102 [IPTC014N10NM5]",
+                            "pos": {
+                                "x": 1.6002,
+                                "y": 1.0541
+                            },
+                            "uuid": "0c2ffc85-870d-49ce-b78f-c20e1bc1ae49"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol PS1101 [RFM_0505S]",
+                            "pos": {
+                                "x": 0.4826,
+                                "y": 1.905
+                            },
+                            "uuid": "8bcd6f4a-f9b2-4997-a778-b7cf3c4a3db5"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol R1120 [CSS4J_4026R_L500F]",
+                            "pos": {
+                                "x": 1.5367,
+                                "y": 1.3462
+                            },
+                            "uuid": "8c5cce4b-6737-4f22-9a3f-f9370f7b1a7e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol Q1103 [IPTC014N10NM5]",
+                            "pos": {
+                                "x": 1.9812,
+                                "y": 0.6985
+                            },
+                            "uuid": "4b2c6c4a-dc17-4a60-9410-9f88a3e860cd"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol Q1104 [IPTC014N10NM5]",
+                            "pos": {
+                                "x": 1.9812,
+                                "y": 1.0541
+                            },
+                            "uuid": "07037a5b-1ab4-4af0-895d-7f2814a58710"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol R1121 [CSS4J_4026R_L500F]",
+                            "pos": {
+                                "x": 1.9177,
+                                "y": 1.3462
+                            },
+                            "uuid": "41810587-012b-4ad8-b644-5205e1046010"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol Q1105 [IPTC014N10NM5]",
+                            "pos": {
+                                "x": 2.3622,
+                                "y": 0.6985
+                            },
+                            "uuid": "a9538d7f-2d7f-482b-b654-65947dd73476"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol Q1106 [IPTC014N10NM5]",
+                            "pos": {
+                                "x": 2.3622,
+                                "y": 1.0541
+                            },
+                            "uuid": "c3b8fb2e-0b8d-4652-a7d8-599c1d597e59"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol R1122 [CSS4J_4026R_L500F]",
+                            "pos": {
+                                "x": 2.2987,
+                                "y": 1.3462
+                            },
+                            "uuid": "7eb9d919-9973-49d8-a607-3d7a8efb58ce"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol D1101 [D_TVS]",
+                            "pos": {
+                                "x": 2.3749,
+                                "y": 1.2319
+                            },
+                            "uuid": "e4a35195-0414-4d39-91b4-531a605e6389"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol R1423 [CSS4J_4026R_L500F]",
+                            "pos": {
+                                "x": 0.3175,
+                                "y": 0.3556
+                            },
+                            "uuid": "a2688a36-72a4-4b58-8e74-a56dd039460e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol J1401 [Conn_01x02]",
+                            "pos": {
+                                "x": 0.4445,
+                                "y": 0.6985
+                            },
+                            "uuid": "fcf21525-ebf6-4b5a-8655-f8367827acdc"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol J1402 [Conn_01x03]",
+                            "pos": {
+                                "x": 0.4445,
+                                "y": 1.0541
+                            },
+                            "uuid": "45dcaec2-e56b-4efd-9918-da3ef90c446f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol U1401 [DRV8353S]",
+                            "pos": {
+                                "x": 0.9017,
+                                "y": 0.7239
+                            },
+                            "uuid": "19d893c3-d5bd-43dd-bb8a-5d7d76131979"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol Q1401 [IPTC014N10NM5]",
+                            "pos": {
+                                "x": 1.6002,
+                                "y": 0.6985
+                            },
+                            "uuid": "220450dc-53e6-4bf0-9c99-80ae05c548ab"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol Q1402 [IPTC014N10NM5]",
+                            "pos": {
+                                "x": 1.6002,
+                                "y": 1.0541
+                            },
+                            "uuid": "8b3d591e-ddc3-42f5-bf5f-d2b721001b18"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol PS1401 [RFM_0505S]",
+                            "pos": {
+                                "x": 0.4826,
+                                "y": 1.905
+                            },
+                            "uuid": "3eb50f90-88fb-43e4-b00d-b4571eda872d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol R1420 [CSS4J_4026R_L500F]",
+                            "pos": {
+                                "x": 1.5367,
+                                "y": 1.3462
+                            },
+                            "uuid": "262c7da0-089d-488f-97b2-c912e70702ea"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol Q1403 [IPTC014N10NM5]",
+                            "pos": {
+                                "x": 1.9812,
+                                "y": 0.6985
+                            },
+                            "uuid": "38668133-4446-4329-9cf8-c072e3e048d0"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol Q1404 [IPTC014N10NM5]",
+                            "pos": {
+                                "x": 1.9812,
+                                "y": 1.0541
+                            },
+                            "uuid": "a36541f7-2451-41ab-9428-da7215d9a335"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol R1421 [CSS4J_4026R_L500F]",
+                            "pos": {
+                                "x": 1.9177,
+                                "y": 1.3462
+                            },
+                            "uuid": "2a20de0a-8270-470e-9920-94cb1d365b6a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol Q1405 [IPTC014N10NM5]",
+                            "pos": {
+                                "x": 2.3622,
+                                "y": 0.6985
+                            },
+                            "uuid": "921d1559-534a-4b66-85f7-ac3524e18e02"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol Q1406 [IPTC014N10NM5]",
+                            "pos": {
+                                "x": 2.3622,
+                                "y": 1.0541
+                            },
+                            "uuid": "5505add1-0a89-4e1b-a205-087fd888ba5b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol R1422 [CSS4J_4026R_L500F]",
+                            "pos": {
+                                "x": 2.2987,
+                                "y": 1.3462
+                            },
+                            "uuid": "9f1c6464-51ce-4bbf-b0d1-727fd85afc3a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol D1401 [D_TVS]",
+                            "pos": {
+                                "x": 2.3749,
+                                "y": 1.2319
+                            },
+                            "uuid": "26eda4db-cd9c-44bf-9b0d-1623845a75f8"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol U204 [TPS3430]",
+                            "pos": {
+                                "x": 2.1971,
+                                "y": 0.9525
+                            },
+                            "uuid": "bf333860-7ad6-4945-8bff-45c87098fdbe"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol R1223 [CSS4J_4026R_L500F]",
+                            "pos": {
+                                "x": 0.3175,
+                                "y": 0.3556
+                            },
+                            "uuid": "23aa263a-4ca5-475b-b75e-e5df3abd7017"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol J1201 [Conn_01x02]",
+                            "pos": {
+                                "x": 0.4445,
+                                "y": 0.6985
+                            },
+                            "uuid": "cfe7f01a-6e13-47a8-be5f-cff10c153c25"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol J1202 [Conn_01x03]",
+                            "pos": {
+                                "x": 0.4445,
+                                "y": 1.0541
+                            },
+                            "uuid": "3a3c687c-aab2-4b9d-bd08-6dda5c599a0c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol U1201 [DRV8353S]",
+                            "pos": {
+                                "x": 0.9017,
+                                "y": 0.7239
+                            },
+                            "uuid": "f6bc7c69-a2da-44df-a5f4-6093cb9d67a0"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol Q1201 [IPTC014N10NM5]",
+                            "pos": {
+                                "x": 1.6002,
+                                "y": 0.6985
+                            },
+                            "uuid": "0af04896-e2d0-4807-b423-60aebab5fb3a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol Q1202 [IPTC014N10NM5]",
+                            "pos": {
+                                "x": 1.6002,
+                                "y": 1.0541
+                            },
+                            "uuid": "699a1d70-6794-4579-ae78-e9fe8a77010c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol PS1201 [RFM_0505S]",
+                            "pos": {
+                                "x": 0.4826,
+                                "y": 1.905
+                            },
+                            "uuid": "81dbd8b8-e650-42d7-9812-3366d20d109d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol R1220 [CSS4J_4026R_L500F]",
+                            "pos": {
+                                "x": 1.5367,
+                                "y": 1.3462
+                            },
+                            "uuid": "c8a7333a-38c8-4dd2-aba2-f9cc6711b872"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol Q1203 [IPTC014N10NM5]",
+                            "pos": {
+                                "x": 1.9812,
+                                "y": 0.6985
+                            },
+                            "uuid": "108975f7-5cfc-4feb-b944-0e4f3f042e3b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol Q1204 [IPTC014N10NM5]",
+                            "pos": {
+                                "x": 1.9812,
+                                "y": 1.0541
+                            },
+                            "uuid": "84314ddf-b113-4222-90fc-e92f42092be4"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol R1221 [CSS4J_4026R_L500F]",
+                            "pos": {
+                                "x": 1.9177,
+                                "y": 1.3462
+                            },
+                            "uuid": "5ced8f47-490b-44ee-a117-af22f4ea80ff"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol Q1205 [IPTC014N10NM5]",
+                            "pos": {
+                                "x": 2.3622,
+                                "y": 0.6985
+                            },
+                            "uuid": "5504ce50-2274-4708-bcdd-98086a5c5520"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol Q1206 [IPTC014N10NM5]",
+                            "pos": {
+                                "x": 2.3622,
+                                "y": 1.0541
+                            },
+                            "uuid": "ade268b6-383f-4b88-a03a-7259b49b17a5"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol R1222 [CSS4J_4026R_L500F]",
+                            "pos": {
+                                "x": 2.2987,
+                                "y": 1.3462
+                            },
+                            "uuid": "68fdde10-cb07-4c89-9468-57a1319f8433"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol D1201 [D_TVS]",
+                            "pos": {
+                                "x": 2.3749,
+                                "y": 1.2319
+                            },
+                            "uuid": "2c1be174-0e8c-4d3c-900a-5491be8a308b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol R1523 [CSS4J_4026R_L500F]",
+                            "pos": {
+                                "x": 0.3175,
+                                "y": 0.3556
+                            },
+                            "uuid": "1c374ee6-9933-4d7a-8473-732e014c6ade"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol J1501 [Conn_01x02]",
+                            "pos": {
+                                "x": 0.4445,
+                                "y": 0.6985
+                            },
+                            "uuid": "2c9ca5bf-ea5a-4e75-b101-d22813b79db3"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol J1502 [Conn_01x03]",
+                            "pos": {
+                                "x": 0.4445,
+                                "y": 1.0541
+                            },
+                            "uuid": "85b0dd24-276b-43f0-bb8c-72dd076c5bd2"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol U1501 [DRV8353S]",
+                            "pos": {
+                                "x": 0.9017,
+                                "y": 0.7239
+                            },
+                            "uuid": "41a85c86-9fb2-4a4a-a16f-71670982741c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol Q1501 [IPTC014N10NM5]",
+                            "pos": {
+                                "x": 1.6002,
+                                "y": 0.6985
+                            },
+                            "uuid": "08df1192-194e-4d65-8057-2acfef1ad3ce"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol Q1502 [IPTC014N10NM5]",
+                            "pos": {
+                                "x": 1.6002,
+                                "y": 1.0541
+                            },
+                            "uuid": "ccc78c07-0ad6-4d50-893f-baaadb374f82"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol PS1501 [RFM_0505S]",
+                            "pos": {
+                                "x": 0.4826,
+                                "y": 1.905
+                            },
+                            "uuid": "5f7338f7-96e7-4feb-8083-728ab7b8d97c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol R1520 [CSS4J_4026R_L500F]",
+                            "pos": {
+                                "x": 1.5367,
+                                "y": 1.3462
+                            },
+                            "uuid": "60c9b322-bd62-46fe-b5b6-1a5ded178e26"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol Q1503 [IPTC014N10NM5]",
+                            "pos": {
+                                "x": 1.9812,
+                                "y": 0.6985
+                            },
+                            "uuid": "eee4ad6d-c5ad-44d4-a2a1-38bf4fee4a9c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol Q1504 [IPTC014N10NM5]",
+                            "pos": {
+                                "x": 1.9812,
+                                "y": 1.0541
+                            },
+                            "uuid": "090c0ef2-db90-43ac-84f4-b638ed68a2ec"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol R1521 [CSS4J_4026R_L500F]",
+                            "pos": {
+                                "x": 1.9177,
+                                "y": 1.3462
+                            },
+                            "uuid": "c9542f76-49cc-41e8-a06d-fdfec910c043"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol Q1505 [IPTC014N10NM5]",
+                            "pos": {
+                                "x": 2.3622,
+                                "y": 0.6985
+                            },
+                            "uuid": "470e49a5-102c-4959-8bd9-e1d4f8c45434"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol Q1506 [IPTC014N10NM5]",
+                            "pos": {
+                                "x": 2.3622,
+                                "y": 1.0541
+                            },
+                            "uuid": "97b159f6-733a-4e0d-96cd-5e26a4564828"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol R1522 [CSS4J_4026R_L500F]",
+                            "pos": {
+                                "x": 2.2987,
+                                "y": 1.3462
+                            },
+                            "uuid": "0a204c5d-30e2-4700-919f-e0767a65e1f5"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol D1501 [D_TVS]",
+                            "pos": {
+                                "x": 2.3749,
+                                "y": 1.2319
+                            },
+                            "uuid": "c2f000ee-24a9-4146-a929-3025e8e374e3"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol R1323 [CSS4J_4026R_L500F]",
+                            "pos": {
+                                "x": 0.3175,
+                                "y": 0.3556
+                            },
+                            "uuid": "d93face6-8d64-4c9c-be12-ad1655c63fbc"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol J1301 [Conn_01x02]",
+                            "pos": {
+                                "x": 0.4445,
+                                "y": 0.6985
+                            },
+                            "uuid": "94983be5-d2df-4e11-bf2b-8e2b0b6e7cac"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol J1302 [Conn_01x03]",
+                            "pos": {
+                                "x": 0.4445,
+                                "y": 1.0541
+                            },
+                            "uuid": "8972b8d2-cf2e-44c8-8ab2-ee1fb57e3016"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol U1301 [DRV8353S]",
+                            "pos": {
+                                "x": 0.9017,
+                                "y": 0.7239
+                            },
+                            "uuid": "f3dc8dc7-2edb-4ba8-8926-37204ba87877"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol Q1301 [IPTC014N10NM5]",
+                            "pos": {
+                                "x": 1.6002,
+                                "y": 0.6985
+                            },
+                            "uuid": "edf04f8c-1f66-4033-9fac-a9899987eefa"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol Q1302 [IPTC014N10NM5]",
+                            "pos": {
+                                "x": 1.6002,
+                                "y": 1.0541
+                            },
+                            "uuid": "2358a515-2498-47f6-9e5a-feb8c46d916f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol PS1301 [RFM_0505S]",
+                            "pos": {
+                                "x": 0.4826,
+                                "y": 1.905
+                            },
+                            "uuid": "b21532e9-005c-49ab-a6d3-8f309a3f6d2f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol R1320 [CSS4J_4026R_L500F]",
+                            "pos": {
+                                "x": 1.5367,
+                                "y": 1.3462
+                            },
+                            "uuid": "94161c12-6e53-457d-b6c5-912fba02c99d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol Q1303 [IPTC014N10NM5]",
+                            "pos": {
+                                "x": 1.9812,
+                                "y": 0.6985
+                            },
+                            "uuid": "9dbee724-5656-4eca-beeb-3e183f98d826"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol Q1304 [IPTC014N10NM5]",
+                            "pos": {
+                                "x": 1.9812,
+                                "y": 1.0541
+                            },
+                            "uuid": "2bab0fc3-b525-4c85-b466-a523b93c8ba7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol R1321 [CSS4J_4026R_L500F]",
+                            "pos": {
+                                "x": 1.9177,
+                                "y": 1.3462
+                            },
+                            "uuid": "01b271a0-3fd7-4fc2-a514-484e69ccec0f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol Q1305 [IPTC014N10NM5]",
+                            "pos": {
+                                "x": 2.3622,
+                                "y": 0.6985
+                            },
+                            "uuid": "f68ff54e-9a73-4d44-8c8a-8f173f3c4056"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol Q1306 [IPTC014N10NM5]",
+                            "pos": {
+                                "x": 2.3622,
+                                "y": 1.0541
+                            },
+                            "uuid": "62d0e71e-f7ac-4886-81e5-fb60e2801124"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol R1322 [CSS4J_4026R_L500F]",
+                            "pos": {
+                                "x": 2.2987,
+                                "y": 1.3462
+                            },
+                            "uuid": "d03d019c-2d63-49ba-a32f-b427ce4c779e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol D1301 [D_TVS]",
+                            "pos": {
+                                "x": 2.3749,
+                                "y": 1.2319
+                            },
+                            "uuid": "4be1dd4b-637d-4c31-ad68-c42350b627be"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol R1623 [CSS4J_4026R_L500F]",
+                            "pos": {
+                                "x": 0.3175,
+                                "y": 0.3556
+                            },
+                            "uuid": "a34c8d24-d8b5-49bc-8ecd-23f68813cb8d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol J1601 [Conn_01x02]",
+                            "pos": {
+                                "x": 0.4445,
+                                "y": 0.6985
+                            },
+                            "uuid": "039220fc-e7ce-4032-a4d0-f759db5aac23"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol J1602 [Conn_01x03]",
+                            "pos": {
+                                "x": 0.4445,
+                                "y": 1.0541
+                            },
+                            "uuid": "d79fe4b2-c923-43ae-8682-d04cf57ad434"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol U1601 [DRV8353S]",
+                            "pos": {
+                                "x": 0.9017,
+                                "y": 0.7239
+                            },
+                            "uuid": "150d39f5-9cb2-469c-97df-d7c6282b3de7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol Q1601 [IPTC014N10NM5]",
+                            "pos": {
+                                "x": 1.6002,
+                                "y": 0.6985
+                            },
+                            "uuid": "127e87af-556a-4dff-88dc-9fbfaffeecc7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol Q1602 [IPTC014N10NM5]",
+                            "pos": {
+                                "x": 1.6002,
+                                "y": 1.0541
+                            },
+                            "uuid": "e4585a6f-9efb-438c-9247-39084f27ac44"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol PS1601 [RFM_0505S]",
+                            "pos": {
+                                "x": 0.4826,
+                                "y": 1.905
+                            },
+                            "uuid": "7d3e5eba-f503-4392-bba3-28f6599bd060"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol R1620 [CSS4J_4026R_L500F]",
+                            "pos": {
+                                "x": 1.5367,
+                                "y": 1.3462
+                            },
+                            "uuid": "662ffae9-2c65-48b1-8257-bcd8b00748bf"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol Q1603 [IPTC014N10NM5]",
+                            "pos": {
+                                "x": 1.9812,
+                                "y": 0.6985
+                            },
+                            "uuid": "967cce3e-29c9-477c-af3c-063bca967925"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol Q1604 [IPTC014N10NM5]",
+                            "pos": {
+                                "x": 1.9812,
+                                "y": 1.0541
+                            },
+                            "uuid": "cfa127f8-13bb-4f0b-9918-b5e22d860c63"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol R1621 [CSS4J_4026R_L500F]",
+                            "pos": {
+                                "x": 1.9177,
+                                "y": 1.3462
+                            },
+                            "uuid": "cde53009-3de4-4fd8-88b1-b0c8bbcf77a7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol Q1605 [IPTC014N10NM5]",
+                            "pos": {
+                                "x": 2.3622,
+                                "y": 0.6985
+                            },
+                            "uuid": "3bdb8e64-3afe-4532-9513-3f2fa5f02488"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol Q1606 [IPTC014N10NM5]",
+                            "pos": {
+                                "x": 2.3622,
+                                "y": 1.0541
+                            },
+                            "uuid": "c6f4ef77-f854-409f-9551-8d5b98c368c6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol R1622 [CSS4J_4026R_L500F]",
+                            "pos": {
+                                "x": 2.2987,
+                                "y": 1.3462
+                            },
+                            "uuid": "96b41c99-82fb-4cf7-9576-a4dfbf74da79"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol D1601 [D_TVS]",
+                            "pos": {
+                                "x": 2.3749,
+                                "y": 1.2319
+                            },
+                            "uuid": "1d88744d-12a6-4141-8353-0af5ac2de686"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                }
+            ]
+        },
+        {
+            "path": "/Auxiliary power/",
+            "uuid_path": "/e5cb1716-e47c-40b9-9ff0-8fb61a7554b3/d295633e-05f2-4f08-9d46-bc3456a269dc",
+            "violations": []
+        },
+        {
+            "path": "/Motor 1 power cell/",
+            "uuid_path": "/e5cb1716-e47c-40b9-9ff0-8fb61a7554b3/3750b397-31d7-4fc2-8175-d681e881fac5",
+            "violations": []
+        },
+        {
+            "path": "/Motor 4 power cell/",
+            "uuid_path": "/e5cb1716-e47c-40b9-9ff0-8fb61a7554b3/bceae7f2-795d-4794-a2e9-a1fbc0097820",
+            "violations": []
+        },
+        {
+            "path": "/Controller and ADC/",
+            "uuid_path": "/e5cb1716-e47c-40b9-9ff0-8fb61a7554b3/1fb3c9d2-2fa9-4a20-9209-bf798c4a31c6",
+            "violations": []
+        },
+        {
+            "path": "/Motor 2 power cell/",
+            "uuid_path": "/e5cb1716-e47c-40b9-9ff0-8fb61a7554b3/c2343781-9855-4277-90ee-7875776317bd",
+            "violations": []
+        },
+        {
+            "path": "/Motor 5 power cell/",
+            "uuid_path": "/e5cb1716-e47c-40b9-9ff0-8fb61a7554b3/bd9a086f-c9a0-4f40-a033-ac0a5b41536f",
+            "violations": []
+        },
+        {
+            "path": "/Motor 3 power cell/",
+            "uuid_path": "/e5cb1716-e47c-40b9-9ff0-8fb61a7554b3/e4554b53-d626-4525-b6d3-755ebfd85fd4",
+            "violations": []
+        },
+        {
+            "path": "/Motor 6 power cell/",
+            "uuid_path": "/e5cb1716-e47c-40b9-9ff0-8fb61a7554b3/9240b598-2d89-4925-9b89-80c884bc1fc3",
+            "violations": []
+        }
+    ],
+    "source": "esc_rev_b.kicad_sch"
+}

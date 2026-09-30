@@ -233,6 +233,23 @@ SYMBOLS = (
         (("1", "GND"),) + tuple((str(cell + 1), f"CELL{cell}_SEL_N") for cell in range(1, 7)),
     ),
     SymbolSpec(
+        "JST_SH_3_WITH_MP", "J",
+        "Connector_JST:JST_SH_SM03B-SRSS-TB_1x03-1MP_P1.00mm_Horizontal",
+        "https://www.jst-mfg.com/product/pdf/eng/eSH.pdf",
+        (("1", "PIN1"), ("2", "PIN2"), ("3", "PIN3"), ("MP", "MOUNT")),
+    ),
+    SymbolSpec(
+        "JST_GH_4_WITH_MP", "J",
+        "Connector_JST:JST_GH_SM04B-GHS-TB_1x04-1MP_P1.25mm_Horizontal",
+        "https://www.jst-mfg.com/product/pdf/eng/eGH.pdf",
+        (("1", "PIN1"), ("2", "PIN2"), ("3", "PIN3"), ("4", "PIN4"), ("MP", "MOUNT")),
+    ),
+    SymbolSpec(
+        "CRYSTAL_GND24", "Y", "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm",
+        "https://abracon.com/Resonators/ABM8G.pdf",
+        (("1", "X1"), ("2", "GND2"), ("3", "X2"), ("4", "GND4")),
+    ),
+    SymbolSpec(
         "SN74LVC1G08", "U", "Package_TO_SOT_SMD:SOT-23-5",
         "https://www.ti.com/lit/ds/symlink/sn74lvc1g08.pdf",
         (("1", "A"), ("2", "B"), ("3", "GND"), ("4", "Y"), ("5", "VCC")),
@@ -784,13 +801,11 @@ def make_motor_sheet(index: int, parent_uuid: str, sheet_uuid: str) -> None:
             rail, batn,
             "Capacitor_SMD:C_0603_1608Metric" if value != "100n" else "Capacitor_SMD:C_0402_1005Metric",
         )
-    add_part(
-        sch, "Device:Crystal", f"Y{base + 1}", "8MHz ABM8G", (170, 225),
-        "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm",
+    add_custom(
+        sch, "CRYSTAL_GND24", f"Y{base + 1}", "8MHz ABM8G", (170, 225),
+        {"1": f"M{n}_OSC_IN", "2": batn, "3": f"M{n}_OSC_OUT", "4": batn},
         "Abracon", "ABM8G-8.000MHZ-18-D2Y-T",
     )
-    label_pin(sch, f"Y{base + 1}", "1", f"M{n}_OSC_IN")
-    label_pin(sch, f"Y{base + 1}", "2", f"M{n}_OSC_OUT")
     add_two_pin(sch, "Device:C", f"C{base + 73}", "12p C0G", (192, 220),
                 f"M{n}_OSC_IN", batn, "Capacitor_SMD:C_0402_1005Metric")
     add_two_pin(sch, "Device:C", f"C{base + 74}", "12p C0G", (192, 232),
@@ -1248,13 +1263,11 @@ def add_can_fd_interface(
     mcp_info = ksa.get_symbol_info("Interface_CAN_LIN:MCP2518FD-xQBB")
     assert mcp_info is not None
     connect_pins(sch, mcp_ref, mcp_nets, tuple((pin.number, pin.name) for pin in mcp_info.pins))
-    add_part(
-        sch, "Device:Crystal", crystal_ref, "40MHz ABM8G", (x + 40, y - 12),
-        "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm",
+    add_custom(
+        sch, "CRYSTAL_GND24", crystal_ref, "40MHz ABM8G", (x + 40, y - 12),
+        {"1": f"{mcp_ref}_OSC1", "2": ground, "3": f"{mcp_ref}_OSC2", "4": ground},
         "Abracon", "ABM8G-40.000MHZ-10-D2Y-T",
     )
-    label_pin(sch, crystal_ref, "1", f"{mcp_ref}_OSC1")
-    label_pin(sch, crystal_ref, "2", f"{mcp_ref}_OSC2")
     add_two_pin(sch, "Device:C", f"C{capacitor_base}", "15p C0G",
                 (x + 58, y - 18), f"{mcp_ref}_OSC1", ground,
                 "Capacitor_SMD:C_0402_1005Metric")
@@ -1382,11 +1395,11 @@ def make_esc_controller(parent_uuid: str, sheet_uuid: str) -> None:
         )
     add_two_pin(sch, "Device:R", "R202", "10k", (150, 75),
                 "3V3", "ESC_RUN", "Resistor_SMD:R_0603_1608Metric")
-    add_part(sch, "Device:Crystal", "Y201", "12MHz ABM8-272-T3", (160, 95),
-             "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm",
-             "Abracon", "ABM8-272-T3")
-    label_pin(sch, "Y201", "1", "ESC_XIN")
-    label_pin(sch, "Y201", "2", "ESC_XOUT")
+    add_custom(
+        sch, "CRYSTAL_GND24", "Y201", "12MHz ABM8-272-T3", (160, 95),
+        {"1": "ESC_XIN", "2": "DGND", "3": "ESC_XOUT", "4": "DGND"},
+        "Abracon", "ABM8-272-T3",
+    )
     add_two_pin(sch, "Device:C", "C213", "15p C0G", (185, 90),
                 "ESC_XIN", "DGND", "Capacitor_SMD:C_0402_1005Metric")
     add_two_pin(sch, "Device:C", "C214", "15p C0G", (185, 100),
@@ -1402,11 +1415,11 @@ def make_esc_controller(parent_uuid: str, sheet_uuid: str) -> None:
     ):
         add_power_flag(sch, ref, net, pos)
 
-    add_part(sch, "Connector_Generic:Conn_01x03", "J201", "ESC_SWD",
-             (60, 175),
-             "Connector_JST:JST_SH_SM03B-SRSS-TB_1x03-1MP_P1.00mm_Horizontal")
-    for pin, net in {"1": "SWCLK", "2": "SWDIO", "3": "DGND"}.items():
-        label_pin(sch, "J201", pin, net)
+    add_custom(
+        sch, "JST_SH_3_WITH_MP", "J201", "ESC_SWD", (60, 175),
+        {"1": "SWCLK", "2": "SWDIO", "3": "DGND", "MP": None},
+        "JST", "SM03B-SRSS-TB",
+    )
     # Native controller-domain USB-C. VBUS is sensed only and cannot power the ESC.
     add_part(
         sch, "Connector:USB_C_Receptacle_USB2.0_16P", "J202", "CTRL_USB_C",
@@ -1644,15 +1657,11 @@ def make_esc_power(parent_uuid: str, sheet_uuid: str) -> None:
     add_two_pin(sch, "Device:Fuse", "F701", "PTC 0.75A", (188, 177),
                 "CAN_5V_RAW", "CAN_5V_OUT", "Fuse:Fuse_1206_3216Metric",
                 "Littelfuse", "1206L075/24WR")
-    add_part(
-        sch, "Connector_Generic:Conn_01x04", "J702", "FLIGHT_CAN_POWER",
-        (230, 177), "Connector_JST:JST_GH_SM04B-GHS-TB_1x04-1MP_P1.25mm_Horizontal",
+    add_custom(
+        sch, "JST_GH_4_WITH_MP", "J702", "FLIGHT_CAN_POWER", (230, 177),
+        {"1": "CAN_5V_OUT", "2": "DGND", "3": "CANH", "4": "CANL", "MP": None},
         "JST", "SM04B-GHS-TB",
     )
-    for pin, net in {
-        "1": "CAN_5V_OUT", "2": "DGND", "3": "CANH", "4": "CANL",
-    }.items():
-        label_pin(sch, "J702", pin, net)
 
     for ref, net, pos in (
         ("#FLG701", "AUX_BATT", (35, 140)), ("#FLG702", "AUX_GND", (55, 140)),

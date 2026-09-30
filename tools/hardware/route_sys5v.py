@@ -45,7 +45,7 @@ def main():
     print("SYS_5V pads:", pads)
 
     # obstacles per layer: other-net tracks, pads, and ALL other-net vias
-    obst_by_layer = {L_F: [], L_B: []}
+    obst_by_layer = {L_F: [], L_B: [], 4: [], 6: []}
     for t in board.GetTracks():
         if isinstance(t, pcbnew.PCB_TRACK) and not isinstance(t, pcbnew.PCB_VIA):
             if t.GetLayer() in obst_by_layer and t.GetNetCode() != ncode:

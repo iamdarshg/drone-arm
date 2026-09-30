@@ -34,7 +34,7 @@ not a substitute for the physical qualification listed in
 | Check | Result | Evidence |
 | --- | --- | --- |
 | Modular hierarchy | PASS | Top sheet, auxiliary power, supervisor, and six separate motor-cell sheets |
-| ERC | PASS | `hardware/esc/rev_b/reports/esc_rev_b_erc.rpt`: zero errors and zero warnings |
+| ERC | PASS | Fresh KiCad 9.0.7 run on current modified hierarchy: `hardware/esc/rev_b/reports/issue13_esc_erc_20260929.json`: zero violations |
 | Design-intent connectivity | PASS | Shared audit: 239 checks, zero failures |
 | Motor controllers | PASS | Six STM32G431CBT6 |
 | Gate drivers | PASS | Six DRV8353SRTAR |
@@ -70,7 +70,7 @@ not a substitute for the physical qualification listed in
 | --- | --- | --- |
 | Distinct board | PASS | No ESC driver, MOSFET, isolation converter, or current-amplifier population |
 | Modular hierarchy | PASS | Power/USB, MCU, sensors, GNSS, RF, and CAN sheets |
-| ERC | PASS | `hardware/main/rev_b/reports/main_rev_b_erc.rpt`: zero errors and zero warnings |
+| ERC | PASS | Fresh KiCad 9.0.7 run on current main hierarchy: `hardware/main/rev_b/reports/issue13_main_erc_20260929.json`: zero violations |
 | CAN controller/transceiver | PASS | MCP2518FD-H/QBB and TCAN3413DR |
 | CAN controller path | PASS | SPI/interrupt to RP2354B, TXCAN/RXCAN to transceiver |
 | Sensor redundancy | PASS | ICM-42688-P plus LSM6DSO32 retained; LPS22DF barometer present |
@@ -84,16 +84,12 @@ not a substitute for the physical qualification listed in
 | Check | ESC | Flight control |
 | --- | --- | --- |
 | Board remains distinct | PASS | PASS |
-| Explicit four-layer stack | PASS: 4 oz outer, 1.5 oz inner | PASS: four-layer 1 oz baseline |
-| Pre-route shorts | PASS: zero | PASS: zero |
-| Pre-route copper-clearance violations | PASS: zero | PASS: zero |
-| Pre-route courtyard overlaps | PASS: zero | PASS: zero |
-| Pre-route illegal zone intersections | PASS: zero | PASS: zero |
-| Sensitive placement | PASS | PASS: CAN, GNSS, sensors, CC1121/CC1190 matching and bypass parts are local rather than parked in generic rows |
-| Gate placement | PASS: series resistors are about 4.1 mm from gates; longest driver-to-resistor air-line about 27.2 mm | Not applicable |
-| Router memory policy | 500 MB Java heap, Serial GC, one optimizer thread | 500 MB Java heap, Serial GC, one optimizer thread |
-| Final routing | IN PROGRESS | IN PROGRESS |
-| Final DRC | PENDING | PENDING |
+| Maximum outline | 150 × 150 mm; larger candidates rejected | 140 × 100 mm; compaction review requested |
+| Copper stack | **MISMATCH**: root PCB is six layers, 4 oz outer / 2 oz inner; architecture docs say four layers, 4 oz outer / 1.5 oz inner | Four-layer baseline; exact stackup still needs fabricator quote |
+| Fresh DRC on current candidate | FAIL: 499 unrouted items, 738 violations; `reports/issue13_root_drc_20260929.json` | FAIL: `main_rev_b_routed_clean.kicad_pcb` has 20 unrouted items, 129 violations; `reports/issue13_routed_clean_drc_20260929.json` |
+| Alternate main candidate | Not applicable | `main_rev_b_final.kicad_pcb` has 47 unrouted items, 7 violations; `reports/issue13_final_drc_20260929.json` |
+| Design-intent audit | PENDING for current exact root PCB | FAIL on `main_rev_b_final.kicad_pcb`: unrouted nets, RF layer/via policy, and USB/CAN skew; do not apply this audit to other PCB hashes |
+| PCBWay PCBA package | BLOCKED: no fully routed, sourced package | BLOCKED: no fully routed, sourced package |
 | Manufacturing exports | PENDING | PENDING |
 
 ## Required bench qualification
@@ -110,3 +106,14 @@ The following cannot be proven by KiCad and therefore remain release gates:
 - CAN fault-injection and bus-off recovery;
 - GNSS desense test; and
 - 915 MHz VNA match plus regional regulatory testing.
+
+## 720 km/h and actuator expansion
+
+The user requested an assessment for a 720 km/h design point and capacity for
+up to twelve standard PWM servo/ESC channels. The current board has two IMUs,
+one absolute-pressure barometer, one GNSS receiver, six PWM outputs, and eight
+unallocated GPIO/ADC pins in the MCU symbol; this is not yet proof of suitability
+for the higher-speed flight envelope. The requirements assessment is in
+`FLIGHT_CONTROL_720KPH_READINESS.md`; the 6/12-channel I/O and actuator power
+proposal is in `ACTUATOR_IO_720KPH.md`. The current main-board limit remains
+140 × 100 mm.

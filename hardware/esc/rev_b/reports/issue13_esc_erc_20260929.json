@@ -1,0 +1,54 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-09-29T20:57:20+0530",
+    "kicad_version": "9.0.7",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/e5cb1716-e47c-40b9-9ff0-8fb61a7554b3",
+            "violations": []
+        },
+        {
+            "path": "/Auxiliary power/",
+            "uuid_path": "/e5cb1716-e47c-40b9-9ff0-8fb61a7554b3/d295633e-05f2-4f08-9d46-bc3456a269dc",
+            "violations": []
+        },
+        {
+            "path": "/Motor 1 power cell/",
+            "uuid_path": "/e5cb1716-e47c-40b9-9ff0-8fb61a7554b3/3750b397-31d7-4fc2-8175-d681e881fac5",
+            "violations": []
+        },
+        {
+            "path": "/Motor 4 power cell/",
+            "uuid_path": "/e5cb1716-e47c-40b9-9ff0-8fb61a7554b3/bceae7f2-795d-4794-a2e9-a1fbc0097820",
+            "violations": []
+        },
+        {
+            "path": "/Controller and ADC/",
+            "uuid_path": "/e5cb1716-e47c-40b9-9ff0-8fb61a7554b3/1fb3c9d2-2fa9-4a20-9209-bf798c4a31c6",
+            "violations": []
+        },
+        {
+            "path": "/Motor 2 power cell/",
+            "uuid_path": "/e5cb1716-e47c-40b9-9ff0-8fb61a7554b3/c2343781-9855-4277-90ee-7875776317bd",
+            "violations": []
+        },
+        {
+            "path": "/Motor 5 power cell/",
+            "uuid_path": "/e5cb1716-e47c-40b9-9ff0-8fb61a7554b3/bd9a086f-c9a0-4f40-a033-ac0a5b41536f",
+            "violations": []
+        },
+        {
+            "path": "/Motor 3 power cell/",
+            "uuid_path": "/e5cb1716-e47c-40b9-9ff0-8fb61a7554b3/e4554b53-d626-4525-b6d3-755ebfd85fd4",
+            "violations": []
+        },
+        {
+            "path": "/Motor 6 power cell/",
+            "uuid_path": "/e5cb1716-e47c-40b9-9ff0-8fb61a7554b3/9240b598-2d89-4925-9b89-80c884bc1fc3",
+            "violations": []
+        }
+    ],
+    "source": "esc_rev_b.kicad_sch"
+}
