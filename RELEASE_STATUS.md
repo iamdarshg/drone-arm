@@ -74,10 +74,23 @@ demonstrate routing or electrical release.
 - Bulk routing was done with FreeRouting 2.4.1 (node-less net, fanout enabled),
   then the canonical GND planes (F.Cu, B.Cu, In1.Cu) were restored with
   `tools/hardware/add_gnd_zones.py` (solid pad connection) and refilled.
-- Result: `hardware/main/rev_b/reports/main_rev_b_105x75_compact_candidate.kicad_pcb`
-  with **0 DRC violations and 31 unconnected items**
-  (`main_rev_b_105x75_compact_candidate_drc.json`). This is the smallest
-  candidate and the best compact-board result; it is **not** fabrication-ready.
+- Result: `hardware/main/rev_b/reports/main_rev_b_105x75_compact_candidate.kicad_pcb`.
+  After interactive hand-routing plus a zone refill the board is at
+  **6 DRC violations and 8 unconnected items**
+  (`main_rev_b_105x75_compact_candidate_drc.json`). The earlier 137-violation
+  reading was stale zone fill, not real copper. This is the smallest candidate
+  and the best compact-board result; it is **not** fabrication-ready.
+- The remaining 8 airwires are U10.10 (/1V1), U10.50 (/3V3), U41.15↔R51.2
+  (CC1190_VDD15), U22.6 (3V3_SENS) and four split `/GND` zone islands. The
+  remaining 6 violations are local clearances between the 0.8 mm POWER traces /
+  vias and neighbouring pads plus one 0.04 mm dangling `/3V3` stub. Scripted
+  nudges and both grid routers regress (each added copper collides with
+  `/PA_EN`, `/RF_GPIO3`, `/3V3_ADC`, `/RF_GPIO0` on inner layers), so the last
+  items require KiCad's interactive push-and-shove router.
+- RF impedance: nine off-width `RF_50R` runs (`CC_LNA_P` 0.20 mm,
+  `CC_LNA_N` 0.25 mm) were widened to the class spec 0.35 mm
+  (`tools/hardware/`). USB differential pair remains in `Default` with no 90 Ω
+  rule and ~38 mm DP/DM skew; needs a `USB90` class and skew tuning.
 - A follow-up FreeRouting 2.4.1 rip-up/optimizer run on the zone-less cut of the
   same board (fanout + optimizer enabled, 60 passes) reduced the residual from
   36 to 31; 14 under-width (0.187 mm) `/GND` Fanout tracks were widened back to
