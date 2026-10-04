@@ -42,7 +42,7 @@ Add-Type -AssemblyName System.Drawing
 function Get-TargetWindow([string]$Title, [int]$Pid2) {
   $cands = @()
   foreach ($p in (Get-Process | Where-Object { $_.MainWindowHandle -ne 0 })) {
-    $match = ($Pid2 -gt 0 -and $p.Id -eq $Pid2) -or ($Title -and $p.MainWindowTitle -like "*$Title*")
+    $match = if ($Pid2 -gt 0) { $p.Id -eq $Pid2 } else { $Title -and $p.MainWindowTitle -like "*$Title*" }
     if ($match) { $cands += $p }
   }
   if ($cands.Count -eq 0) { throw "window not found (title='$Title' pid=$Pid2)" }
@@ -64,7 +64,8 @@ function Convert-SendKeys([string]$combo) {
            f9='{F9}';f10='{F10}';f11='{F11}';f12='{F12}' }
   $parts = $combo.ToLower() -split '\+'
   $prefix = ''; $last = $parts[-1]
-  foreach ($p in $parts[0..($parts.Count-2)]) {
+  $mods = if ($parts.Count -gt 1) { $parts[0..($parts.Count-2)] } else { @() }
+  foreach ($p in $mods) {
     switch ($p) { 'ctrl' {$prefix+='^'} 'alt' {$prefix+='%'} 'shift' {$prefix+='+'} default {throw "unknown mod '$p'"} }
   }
   if ($map.ContainsKey($last)) { return $prefix + $map[$last] }
@@ -80,7 +81,7 @@ switch ($cmd) {
   'shot' {
     $out = if ($p['out']) { $p['out'] } else { Join-Path $env:TEMP ("cu_" + (Get-Date -Format 'HHmmssfff') + ".png") }
     $pidArg = 0; if ($p.ContainsKey('pid')) { $pidArg = [int]$p['pid'] }
-    if ($p['window']) {
+    if ($p['window'] -or $pidArg -gt 0) {
       $proc = Get-TargetWindow $p['window'] $pidArg
       Focus-Window $proc
       $r = New-Object CU.Native+RECT
