@@ -1,0 +1,26 @@
+{
+  "board": "esc-power",
+  "stem": "revc8_r6_4mil",
+  "board_file": "revc8_r6_4mil.kicad_pcb",
+  "board_bytes": 3541960,
+  "opens": 47,
+  "violations": 0,
+  "net_violations": 0,
+  "violation_types": {},
+  "shorts": 0,
+  "crossings": 0,
+  "copper_finish": "ENIG",
+  "thickness_mm": 1.6,
+  "vias": 295,
+  "via_nonthrough": 0,
+  "via_spans": [
+    "F.Cu->B.Cu"
+  ],
+  "via_histogram": {
+    "0.6000/0.300": 15,
+    "0.7000/0.300": 118,
+    "1.0000/0.500": 162
+  },
+  "min_via_drill": 0.3,
+  "drc_json": "drc_revc8_r6_4mil.json"
+}

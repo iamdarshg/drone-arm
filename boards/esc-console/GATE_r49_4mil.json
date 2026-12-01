@@ -1,0 +1,25 @@
+{
+  "board": "esc-console",
+  "stem": "r49_4mil",
+  "board_file": "r49_4mil.kicad_pcb",
+  "board_bytes": 3311136,
+  "opens": 68,
+  "violations": 0,
+  "net_violations": 0,
+  "violation_types": {},
+  "shorts": 0,
+  "crossings": 0,
+  "copper_finish": "ENIG",
+  "thickness_mm": 1.6,
+  "vias": 340,
+  "via_nonthrough": 0,
+  "via_spans": [
+    "F.Cu->B.Cu"
+  ],
+  "via_histogram": {
+    "0.5000/0.300": 13,
+    "0.6000/0.300": 327
+  },
+  "min_via_drill": 0.3,
+  "drc_json": "drc_r49_4mil.json"
+}
