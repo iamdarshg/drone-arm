@@ -1,0 +1,40 @@
+2026-11-28 01:19:12.527 INFO   Freerouting v2.5.0 (build-date: 2026-10-05)
+2026-11-28 01:19:13.236 INFO   Hardware: 16 CPU cores, 97 CPU score, 2000 MB RAM
+2026-11-28 01:19:13.262 WARN   Deprecated settings path '-mp / --router.max_passes'; use '--router.autorouter.max_passes' instead. The old path will be removed in a future release.
+2026-11-28 01:19:13.267 WARN   Couldn't get screen resolution. If you are running in a headless environment, disable the GUI by setting gui.enabled to false.
+2026-11-28 01:19:14.928 WARN   Deprecated settings path 'router.max_passes'; use 'router.autorouter.max_passes' instead. The old path will be removed in a future release.
+2026-11-28 01:19:16.263 INFO   [44C0AA\FF4415] Loading board file 'console_nz.dsn'...
+2026-11-28 01:19:18.798 INFO   New version available: v2.6.0
+2026-11-28 01:19:22.169 WARN   DSN file 'console_nz.dsn' was loaded with 16 warning(s).
+2026-11-28 01:19:22.488 INFO   [44C0AA\FF4415] Job '44C0AA\FF4415' started at 2026-11-27T19:49:22.486482300Z.
+2026-11-28 01:19:25.412 WARN   Design Warning: Board has 9 pre-existing clearance violation(s) in the loaded design (before routing):
+  - 9 unfixable violation(s) (cannot be resolved by Freerouting):
+      * 9 fixed trace/via clearance violations (first 5 shown):
+          - FixedTrace#2987 [net CSA_M7_B] <-> ObstacleArea#867
+          - R155.2 [net +3V3_REF_A] <-> FixedVia#4291 [net +3V3_REF_A]
+          - U17.16 [net +3V3_REF_A] <-> FixedVia#4293 [net +3V3_REF_A]
+          - U17.6 [net +3V3_REF_A] <-> FixedVia#4290 [net +3V3_REF_A]
+          - U18.8 [net AGND] <-> FixedVia#4384 [net AGND]
+          ... and 4 more
+  - 0 potentially fixable violations
+Notice: Freerouting does not modify component placement, board outlines, or fixed items.
+Resolving these 9 unfixable violation(s) is the responsibility of the board author in their EDA tool (e.g. KiCad).
+2026-11-28 01:19:26.141 INFO   [44C0AA\FF4415] Pipeline thread limits: autorouter pass is single-threaded, optimizer.max_threads=10.
+2026-11-28 01:19:28.822 INFO   [44C0AA\FF4415] Fanout stage started on board '74292714eb1e5ab7b8219bb19b37bb10' with 379 of 704 SMD pins needing fanout (227 already connected, 98 netless).
+2026-11-28 01:21:02.653 INFO   [44C0AA\FF4415] Fanout pass #1 on board 'cd3435741660ab20764776befcda0c08' completed in 92.18 seconds with 228 SMD pins fanouted, 101 not routed, 0 insert errors, +35 extra vias (0 SMD pins still to check in pass, ripup costs=100).
+2026-11-28 01:21:03.171 INFO   [44C0AA\FF4415] Fanout stage completed: started with 606 total SMD pins, completed in 93.25 seconds, escaped pins: 489/606 (80.7%), using 62.80 total CPU seconds, 8.64 GB total allocated, and 140.2 MB peak heap usage.
+2026-11-28 01:21:05.943 INFO   [44C0AA\FF4415] Auto-routing stage started on board 'cd3435741660ab20764776befcda0c08' with baseline score 429.41 for 231 unrouted items.
+2026-11-28 01:54:17.581 INFO   [44C0AA\FF4415] Auto-routing pass #1 on board 'cd3435741660ab20764776befcda0c08' was completed in 1990.58 seconds with score 703.49 (120 unrouted and 9 violations), using 1509.64 CPU seconds and the job allocated 228.10 GB of memory so far.
+2026-11-28 01:54:22.241 INFO   [44C0AA\FF4415] Auto-routing stage completed: started with 339 unrouted nets, completed in 2094.88 seconds, final score: 703.49 (120 unrouted and 9 violations), using 1513.22 total CPU seconds, 228.36 GB total allocated, and 312.5 MB peak heap usage.
+2026-11-28 01:54:23.866 INFO   [44C0AA\FF4415] Skipping optimization stage: the board has 120 unrouted connection(s) (optimizer only runs on completely routed boards).
+2026-11-28 01:54:24.646 INFO   [44C0AA\FF4415] Job '44C0AA\FF4415' finished with state: COMPLETED (elapsed: 35 minutes 2.13 seconds, finished at UTC: 2026-11-27T20:24:24.621228900Z).
+2026-11-28 01:54:24.652 INFO   Saving output file 'D:\ep-audit-evidence\fab-ready\route\console_nz.ses' (SES)...
+2026-11-28 01:54:24.680 INFO   Successfully saved output file 'D:\ep-audit-evidence\fab-ready\route\console_nz.ses' (444012 bytes).
+
+????????????????????????????????????????????????????????????????????
+?           Thank you for using Freerouting!                       ?
+?                                                                  ?
+?  If you would like to support the project, please visit          ?
+?  https://www.freerouting.app/donate.html                         ?
+?  Every contribution helps keep this project open and active!     ?
+????????????????????????????????????????????????????????????????????

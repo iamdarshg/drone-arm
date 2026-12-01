@@ -1,0 +1,28 @@
+{
+ "accepted": false,
+ "bytes": 3667119,
+ "crossings": 0,
+ "net": 142,
+ "opens": 158,
+ "reason": "acceptance gate failed: shorts=22, crossings=0, opens=158 (need shorts==0, crossings==0, opens<158); the import is **not deterministic**: across 3 identical runs of the same SES, shorts ranged 22-24 while opens stayed 158; the shorts count is a sample, not a constant",
+ "ses": "revc8_m6.ses",
+ "ses_bytes": 419500,
+ "sha256": "57da4b105e75019bc7e3d58bd862e80c352d5e1ee36d41ad27c7df68dd152868",
+ "shorts": 22,
+ "shorts_range": [
+  22,
+  24
+ ],
+ "spread_runs": 3,
+ "stem": "esp_m6",
+ "types": {
+  "clearance": 14,
+  "copper_edge_clearance": 4,
+  "lib_footprint_mismatch": 48,
+  "shorting_items": 22,
+  "solder_mask_bridge": 42,
+  "track_dangling": 14,
+  "via_dangling": 46
+ },
+ "violations": 190
+}
