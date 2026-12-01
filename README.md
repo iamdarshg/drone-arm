@@ -6,7 +6,7 @@ Flight-controller arm plus its two ESC boards. Three boards are focus: the main 
 
 | board | file | status |
 |---|---|---|
-| main | `boards/main/hardware/main/main.kicad_pcb` | focus (existing path) |
+| main | `hardware/main/main.kicad_pcb` | focus |
 | esc-console | `boards/esc-console/r49_4mil.kicad_pcb` | focus |
 | esc-power | `boards/esc-power/revc8_r6_4mil.kicad_pcb` | focus |
 
