@@ -1,11 +1,12 @@
 # Drone Arm
 
-Flight-controller arm board plus its ESC console and ESC power stage. Three boards are current here; that is the permitted exception, every other repository in this programme carries exactly one.
+Flight-controller arm board plus its ESC console and ESC power stage. Three boards are current here; that is the permitted exception for this programme.
 
 ## Boards of record
 
 | board | file | opens | violations | shorts | crossings | vias | finish |
 |---|---|---|---|---|---|---|---|
+| `main` | `hardware/main/main.kicad_pcb` | 0 | 103 | 38 | 0 | 281 | ENIG |
 | `esc-console` | `boards/esc-console/r49_4mil.kicad_pcb` | 68 | 0 | 0 | 0 | 340 | ENIG |
 | `esc-power` | `boards/esc-power/revc8_r6_4mil.kicad_pcb` | 47 | 0 | 0 | 0 | 295 | ENIG |
 
@@ -17,6 +18,7 @@ Each layout carries footprints whose pads have **no `(net ...)` clause at all** 
 
 | board | footprints | pads | un-netted pads | entirely un-netted footprints |
 |---|---|---|---|---|
+| `main` | 112 | 668 | 124 | 0 |
 | `esc-console` | 169 | 861 | 131 | 2 |
 | `esc-power` | 224 | 1680 | 564 | 51 |
 
@@ -33,9 +35,9 @@ The affected references are named in `PLACEHOLDERS.md` in each board directory. 
 
 ## Repository layout
 ```
-hardware/main/       the arm board (main.kicad_pcb), unchanged path
-boards/esc-console/  ESC console, 107.1 x 60.1 mm, 4 copper layers
-boards/esc-power/    ESC power stage, 151.87 x 122.65 mm, 4 copper layers
+hardware/main/       the arm board (main.kicad_pcb), its schematic and its libraries
+boards/esc-console/  ESC console, 107.0 x 60.0 mm, 4 copper layers
+boards/esc-power/    ESC power stage, 151.77 x 122.55 mm, 4 copper layers
 deprecated/          nineteen earlier layouts, kept for provenance
 README.md
 ```
@@ -49,3 +51,8 @@ README.md
 ```
 
 `kicad-cli` reports an `--output` path but resolves the project from the board's basename, so a renamed copy silently falls back to the board's own stored rules.
+
+## One defect worth naming
+
+All 38 `shorting_items` rows on the arm board are a single footprint: `AE1`, the TI SWRA416 868/915 MHz antenna, has 20 pads and exactly one `(net ...)` clause between them, so its own pads and segments register as shorting each other. 37 of the 38 involve only netless items - not one row is a net-versus-net short. `AE1` also owns every one of the board's 124 un-netted pads, which is why the arm board reads 124 floating pads and still 0 opens.
+
