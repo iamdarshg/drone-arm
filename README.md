@@ -12,6 +12,27 @@ Flight-controller arm board plus its ESC console and ESC power stage. Three boar
 
 These are the only boards in this repository that are current. Everything else is under `deprecated/` with a note naming what replaced it, kept for provenance and not to be fabricated.
 
+## Revision status
+
+Current revisions: `hardware/main/main.kicad_pcb` (arm board),
+`boards/esc-console/r49_4mil.kicad_pcb` and `boards/esc-power/revc8_r6_4mil.kicad_pcb`.
+The main and ESC boards entered this repository's present location at commit `4afc195`
+(2026-12-01).
+
+The 18 earlier layouts still present in this repository are:
+
+> **DEPRECATED — historical reference only; do not fabricate.**
+
+They were moved unchanged, so their bytes and history are intact.
+
+Every fabrication and assembly instruction in this README points at the current revisions
+and nothing else: the Gerbers, drill files, job files, position files, BOM and CPL beside
+each board of record. There are no obsolete variants in any default release path, and no
+tags exist in this repository, so the commit ids are the reference points. The full
+per-variant table is in `deprecated/DEPRECATED.md`.
+
+
+
 ## The defect that blocks ordering
 
 Each layout carries footprints whose pads have **no `(net ...)` clause at all** - not a net of zero, an absent clause. A pad outside every net is invisible to connectivity checking, so a board can report `opens: 0` while a part is wired to nothing. Measured on these boards:
