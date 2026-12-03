@@ -18,3 +18,11 @@ SHA-256 in table order:
 - `4efdd80ab741cf767e6a682e0b64f9e7edfb6fc8590370eae04763cc2661bc6e`
 
 These findings do not verify schematic parity, functionality, or any fabrication package.
+
+## ESC follow-up: why neither open count changed
+
+- Fresh native KiCad zone refill on copies with their same-stem projects: console **68 → 68**, power **47 → 47** unconnected. Warnings stayed 5 and 48 respectively. No copper, rules, or net assignments were changed in the repository.
+- Exported candidate netlists from both checked-in ESC roots, then compared actual numbered pad identities and grouping. Neither is a release match. Best console overlap is 40 of 727 netted layout pads against `hardware/esc/rev_b/esc_rev_b.kicad_sch` (only 24 of those 40 preserve connectivity grouping); neither root matched the power layout's 612 netted pad identities. This rules out treating either assembly as a verified match to those chassis projects.
+- `peer/esc-console-result` and `peer/esc-power-result` are result placeholders, not completed routed boards. Do not inherit a claimed pass from them.
+
+The next needed input is the authoritative schematic/netlist for these exact layout variants or a documented reference and pin mapping. Do not rename nets, suppress the open check, or use a guessed mapping to zero the report.
