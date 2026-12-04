@@ -460,16 +460,52 @@ is the intuitive answer and it is wrong for the binding case.
   trustworthy than their absolute values.
 - Whether 400–450 A is a valid requirement is the user's call. The repo
   specified 360 A.
-- The DRC state of all three boards is disqualifying regardless of thermals:
+- The DRC state of all three boards is disqualifying regardless of thermals. Each
+  row below was re-run this pass from an isolated copy, in the folder that holds
+  the board, with `kicad-cli 9.0.7 pcb drc --severity-all --format json --units mm`:
 
-| board | violations | unconnected |
-|---|---|---|
-| esc_esc | 382 | 282 |
-| esc_rev_b | 738 | 499 |
-| revc8 | 278 | 166 |
+  | board | scored against | violations | unconnected |
+  |---|---|---|---|
+  | `esc` (`hardware/esc/esc/esc.kicad_pcb`) | its own `.kicad_pro` | 382 | 282 |
+  | `esc_rev_b` (`hardware/esc/rev_b/esc_rev_b.kicad_pcb`) | its own `.kicad_pro` | 738 | 499 |
+  | revc8 (`esc-power-eng/drc/REVC_s203/board.kicad_pcb`) | its own `.kicad_pro` + `.kicad_dru` | **575** | 166 |
 
-None of the three is fabricable as it stands, so "closest to 400 A" is a relative
-statement about thermal headroom, not a shipping recommendation.
+  **The revc8 figure in the first draft of this document was wrong, and wrong in a
+  way that flattered the board.** It said 278. That number is real, but it is the
+  *bare-file* score: a `.kicad_pcb` with no `.kicad_pro` and no `.kicad_dru` beside
+  it is graded against KiCad's defaults, not against the 0.250 mm 4 oz rule set
+  this board was designed to. Measured on the same board file:
+
+  | files present | violations | unconnected |
+  |---|---|---|
+  | bare board only | 278 | 166 |
+  | board + `.kicad_pro` | 946 or 947, run-dependent | 166 |
+  | board + `.kicad_pro` + `.kicad_dru` | **575** | 166 |
+
+  The middle row is a range, not laziness. `kicad-cli` is not deterministic at
+  count level here: five consecutive runs of the identical bytes gave
+  947, 947, 947, 947, 946, and the difference sits entirely in `clearance`
+  (468/469/470). The bare and full-rule counts were stable 5-of-5. This is KiCad's
+  known row-identity instability -- the same physical defect can be reported once
+  or dropped when KiCad picks which representative object to name -- surfacing at
+  count level instead of only inside the row text. Quoting `946` or `947` as *the*
+  number would be false precision, so the table says so.
+
+  So the 278/166 pair that other ESC reports quote for this board reproduces
+  exactly -- as the bare-file number. `REPORT.md:1986` had already warned that "the
+  575/167 baseline quoted in earlier passes does not reproduce"; it was right that
+  575 appears, and 575 is what the record rule set returns. The revision judgement
+  does not change: all three boards are disqualified either way, and revc8 is still
+  the best of the three on violations even at 575. What changes is that the number
+  here is now the one its own rule set produces, on the same standard applied to
+  the other two.
+
+  The other two rows needed no correction. Both reproduce their quoted counts
+  exactly when scored with their own `.kicad_pro`, and neither board has a
+  `.kicad_dru`.
+
+  None of the three is fabricable as it stands, so "closest to 400 A" is a relative
+  statement about thermal headroom, not a shipping recommendation.
 
 ---
 
