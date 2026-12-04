@@ -123,8 +123,12 @@ NOT_GATED = {
         "printed by the audit's parallel-invariance block, but the row shape is "
         "wide enough that header-keyed parsing is brittle; the same quantities "
         "are gated through the paralleling Tj table instead",
-    "| board | violations | unconnected |": "recorded DRC state; reproduced per-board in "
-        "isolated runs, provenance in section 9",
+    "| board | scored against | violations | unconnected |":
+        "live kicad-cli DRC, re-run this pass per board from an isolated copy; "
+        "the rule set each board is scored against is named in the table itself "
+        "because revc8 was once quoted at its bare-file score",
+    "| files present | violations | unconnected |":
+        "the three-way demonstration that 278 is the bare-file score",
     "| claim | produced by |": "the provenance table itself",
 }
 
