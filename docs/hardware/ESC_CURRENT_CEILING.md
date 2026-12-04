@@ -490,15 +490,30 @@ statement about thermal headroom, not a shipping recommendation.
 | copper area per phase node | text parse of each `.kicad_pcb` |
 | FET courtyard 156.9 mm² | `fp_rect` on `F.CrtYd`, 10.60 × 14.80 mm |
 | DRC counts | `kicad-cli 9.0.7 pcb drc`, isolated copy per board |
+| **every figure above, re-derived** | **`tools/hardware/audit_esc_current_ceiling.py`** |
 
-Scripts are in `D:\CodeProjects\edf-esc\build\`. `doc_numbers.py` emits every
-figure above; `audit_doc2.py` parses this document, extracts each quoted value
-from it, and re-derives it with a different algorithm (bisection on the residual
-rather than the model's fixed-point iteration) across 140 checks. It exits 0 only
-if every figure reproduces, and it is gated against regression: mutating a single
-table cell to `11.224 W` makes it fail and name that cell.
+The audit lives in this repository, next to the document it checks. It parses
+this file, extracts each quoted value from it, and re-derives it with a different
+algorithm — bisection on the residual rather than the model's fixed-point
+iteration, closed form where the curve is linear — across **192 checks**. It exits
+0 only if every figure reproduces, and it asserts a row count for each table, so
+a table that stops parsing fails loudly instead of comparing zero rows and
+reporting success.
 
-Two superseded artifacts are worth knowing about so they are not mistaken for
+`tests/test_esc_current_ceiling.py` runs it under `pytest tests`, so a stale
+figure fails the suite like any other regression. That test also holds an
+inventory of every table in this document: each one is either gated or listed as
+a deliberate exemption with its reason, so a new table cannot appear here
+unverified.
+
+Regression control: single-cell mutations across all seven gated tables fail the
+audit and name the cell. That is how the `96.8 %` rounding error and a mutated
+frequency row were caught before this document was committed — the first version
+of the audit compared the model against numbers typed into itself, which is a
+mirror, not a check.
+
+Scripts that are not part of the shipped verification (the exploration that
+produced these numbers) remain in `D:\CodeProjects\edf-esc\build\`. Two superseded artifacts are worth knowing about so they are not mistaken for
 current results. `build/sw_bracket.py` computed the wrong loss-window charge (its
 helper added `Qgs` to its own argument, so a row labelled 34 nC actually used
 87 ns); it is superseded by `build/sw_bracket2.py`. `build/verify_structure.py`
