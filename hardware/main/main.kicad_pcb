@@ -2804,7 +2804,7 @@
 			(drill 0.65)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/SCLK")
+			(net "SCLK")
 			(pinfunction "Pin_5")
 			(pintype "passive")
 			(uuid "c17aa507-8dca-4b6c-ad4f-12f679f90355")
@@ -2815,7 +2815,7 @@
 			(drill 0.65)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/MOSI")
+			(net "MOSI")
 			(pinfunction "Pin_6")
 			(pintype "passive")
 			(uuid "857d5d58-a5da-4a06-9099-8bc55fa53375")
@@ -6340,7 +6340,7 @@
 			(size 0.8 0.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/MOSI")
+			(net "MOSI")
 			(pinfunction "GPIO6")
 			(pintype "bidirectional")
 			(uuid "b2a756cb-9730-4df0-b69a-edc3be4c25d6")
@@ -6350,7 +6350,7 @@
 			(size 0.8 0.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/SCLK")
+			(net "SCLK")
 			(pinfunction "GPIO7")
 			(pintype "bidirectional")
 			(uuid "bee9a8df-cf6c-4567-9267-c76e30c0e29a")
@@ -7797,7 +7797,7 @@
 			(drill 0.65)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/SCLK")
+			(net "SCLK")
 			(pinfunction "Pin_5")
 			(pintype "passive")
 			(uuid "b05579b2-65e4-468c-9337-c41fa1462a27")
@@ -7808,7 +7808,7 @@
 			(drill 0.65)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/MOSI")
+			(net "MOSI")
 			(pinfunction "Pin_6")
 			(pintype "passive")
 			(uuid "087be470-71ff-44cb-82ec-e38b7002409d")
@@ -9718,7 +9718,7 @@
 			(at -2.45 1.25 90)
 			(size 0.3 0.85)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/MOSI")
+			(net "MOSI")
 			(pinfunction "SI")
 			(pintype "passive")
 			(uuid "c3d928f3-f8e1-4592-820e-38f24b49d618")
@@ -9727,7 +9727,7 @@
 			(at -2.45 1.75 90)
 			(size 0.3 0.85)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/SCLK")
+			(net "SCLK")
 			(pinfunction "SCLK")
 			(pintype "passive")
 			(uuid "6777d1e2-98f9-4a92-9f8e-56d051a8df31")
@@ -13078,7 +13078,7 @@
 			(drill 0.65)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/SCLK")
+			(net "SCLK")
 			(pinfunction "Pin_5")
 			(pintype "passive")
 			(uuid "b3f2e079-fb49-4df6-81db-de5814e57889")
@@ -13089,7 +13089,7 @@
 			(drill 0.65)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/MOSI")
+			(net "MOSI")
 			(pinfunction "Pin_6")
 			(pintype "passive")
 			(uuid "a92180de-7559-4907-b4d1-561d0229031b")
@@ -14621,7 +14621,7 @@
 			(size 0.425 0.35)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/SCLK")
+			(net "SCLK")
 			(pinfunction "SCL")
 			(pintype "input")
 			(uuid "7a8ae05d-0b62-4a54-9081-df89fdb52e23")
@@ -14641,7 +14641,7 @@
 			(size 0.35 0.425)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/MOSI")
+			(net "MOSI")
 			(pinfunction "SDA")
 			(pintype "bidirectional")
 			(uuid "6f0524c5-b7ac-4895-8e21-f0b9687e392d")
@@ -16059,7 +16059,7 @@
 		(layer "F.Cu")
 		(uuid "a18dc632-fc1b-4006-9785-6886dbc95240")
 		(at 1.650001 30.199998 -90)
-		(descr "Soldered wire connection, for a single 0.5 mmÂ² wire, reinforced insulation, conductor diameter 0.9mm, outer diameter 2.3mm, size source Multi-Contact FLEXI-xV 0.50 (https://www.staubli.com/content/dam/ecs/catalogs-brochures/TM/CAB-Main-11014119-en.pdf#page=11), bend radius 3 times outer diameter, generated with kicad-footprint-generator")
+		(descr "Soldered wire connection, for a single 0.5 mmÃ‚Â² wire, reinforced insulation, conductor diameter 0.9mm, outer diameter 2.3mm, size source Multi-Contact FLEXI-xV 0.50 (https://www.staubli.com/content/dam/ecs/catalogs-brochures/TM/CAB-Main-11014119-en.pdf#page=11), bend radius 3 times outer diameter, generated with kicad-footprint-generator")
 		(tags "connector wire 0.5sqmm")
 		(property "Reference" "J6"
 			(at 0 -2.35 90)
@@ -20490,7 +20490,7 @@
 			(drill 0.65)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/SCLK")
+			(net "SCLK")
 			(pinfunction "Pin_5")
 			(pintype "passive")
 			(uuid "56edd248-51bf-4690-9da0-f0ccdf7a508e")
@@ -20501,7 +20501,7 @@
 			(drill 0.65)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/MOSI")
+			(net "MOSI")
 			(pinfunction "Pin_6")
 			(pintype "passive")
 			(uuid "a980cebf-c0ad-4e5d-8955-8a24f53d5bfb")
@@ -22526,7 +22526,7 @@
 			(at 2.212 -1.75 180)
 			(size 0.3 1.425)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/SCLK")
+			(net "SCLK")
 			(pinfunction "SCLK")
 			(pintype "passive")
 			(uuid "fdfa4a83-5e95-4506-a6e4-c2668e8e4bdf")
@@ -22535,7 +22535,7 @@
 			(at 2.212 -2.25 180)
 			(size 0.3 1.425)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/MOSI")
+			(net "MOSI")
 			(pinfunction "SDI")
 			(pintype "passive")
 			(uuid "532f12dd-d8f4-4628-9523-1b46408537e3")
@@ -24035,7 +24035,7 @@
 			(drill 0.65)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/SCLK")
+			(net "SCLK")
 			(pinfunction "Pin_5")
 			(pintype "passive")
 			(uuid "72a72e68-37b2-45f9-8c03-a476f3342494")
@@ -24046,7 +24046,7 @@
 			(drill 0.65)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/MOSI")
+			(net "MOSI")
 			(pinfunction "Pin_6")
 			(pintype "passive")
 			(uuid "57f26b4f-9feb-4183-8167-8bf510e13cb0")
@@ -39203,7 +39203,7 @@
 		(end 37.725 29.45)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/SCLK")
+		(net "SCLK")
 		(uuid "04f5db1d-eb84-4a5a-9c11-c0e0b7fedaec")
 	)
 	(segment
@@ -39211,7 +39211,7 @@
 		(end 48.965 3.15)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/SCLK")
+		(net "SCLK")
 		(uuid "07b8b5bd-5488-4a18-9706-dca9fc00e674")
 	)
 	(segment
@@ -39219,7 +39219,7 @@
 		(end 19.7513 33.8625)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/SCLK")
+		(net "SCLK")
 		(uuid "1bd7bd2d-b0a9-41bc-b57b-14025b555344")
 	)
 	(segment
@@ -39227,7 +39227,7 @@
 		(end 35.875 7.22)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/SCLK")
+		(net "SCLK")
 		(uuid "2066b56d-c99c-4c05-9494-7c0cea279ff0")
 	)
 	(segment
@@ -39235,7 +39235,7 @@
 		(end 22.060436 36.451066)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/SCLK")
+		(net "SCLK")
 		(uuid "25265b10-2fcf-4801-88ea-0806e3400936")
 	)
 	(segment
@@ -39243,7 +39243,7 @@
 		(end 60.425 25.8)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/SCLK")
+		(net "SCLK")
 		(uuid "3f6109f7-6495-4c1d-88ba-a2504a703f65")
 	)
 	(segment
@@ -39251,7 +39251,7 @@
 		(end 19.7533 33.8625)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/SCLK")
+		(net "SCLK")
 		(uuid "44a73d1d-03db-435f-9201-58e6ba0bc37e")
 	)
 	(segment
@@ -39259,7 +39259,7 @@
 		(end 16.6094 30.7206)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/SCLK")
+		(net "SCLK")
 		(uuid "4e5c64d7-7549-41d8-b89c-96cb5e7cfeac")
 	)
 	(segment
@@ -39267,7 +39267,7 @@
 		(end 22.28 1.65)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/SCLK")
+		(net "SCLK")
 		(uuid "4f7d2e1d-4889-4f9d-a868-e7dc57e658c3")
 	)
 	(segment
@@ -39275,7 +39275,7 @@
 		(end 48.965 14.739348)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/SCLK")
+		(net "SCLK")
 		(uuid "506bbc7e-b4be-478e-905c-95c39e3eddcd")
 	)
 	(segment
@@ -39283,7 +39283,7 @@
 		(end 39.461765 29.986765)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/SCLK")
+		(net "SCLK")
 		(uuid "552ac616-433f-4c39-9317-9eb7ea0166d3")
 	)
 	(segment
@@ -39291,7 +39291,7 @@
 		(end 44.895 7.22)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/SCLK")
+		(net "SCLK")
 		(uuid "561588e5-3a61-455a-9322-d8a5f0b2923b")
 	)
 	(segment
@@ -39299,7 +39299,7 @@
 		(end 49.965 15.475)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/SCLK")
+		(net "SCLK")
 		(uuid "64dd42a1-5534-4602-882c-d1cc1752f828")
 	)
 	(segment
@@ -39307,7 +39307,7 @@
 		(end 60.425 25.8)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/SCLK")
+		(net "SCLK")
 		(uuid "6672d3e0-7aa8-4d43-96e4-aa9ff6d63de9")
 	)
 	(segment
@@ -39315,7 +39315,7 @@
 		(end 39.461765 30.261821)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/SCLK")
+		(net "SCLK")
 		(uuid "6696c16b-a630-4f7f-b4dc-cf8ba516967c")
 	)
 	(segment
@@ -39323,7 +39323,7 @@
 		(end 35.875 7.22)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/SCLK")
+		(net "SCLK")
 		(uuid "7331b8f1-3ff6-424f-857b-4b0e7241acf6")
 	)
 	(segment
@@ -39331,7 +39331,7 @@
 		(end 21.3829 35.77353)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/SCLK")
+		(net "SCLK")
 		(uuid "92905adc-98de-472d-a8b7-560add0069ab")
 	)
 	(segment
@@ -39339,7 +39339,7 @@
 		(end 39.7 30.225)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/SCLK")
+		(net "SCLK")
 		(uuid "a460cf84-1f9d-4614-b4c9-a1de7744552e")
 	)
 	(segment
@@ -39347,7 +39347,7 @@
 		(end 21.3829 35.4921)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/SCLK")
+		(net "SCLK")
 		(uuid "bc91ab78-5b25-4b8f-9378-eddd41f49624")
 	)
 	(segment
@@ -39355,7 +39355,7 @@
 		(end 17.055 30.275)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/SCLK")
+		(net "SCLK")
 		(uuid "bcfefda3-9a92-426b-a45e-a3afce3a137a")
 	)
 	(segment
@@ -39363,7 +39363,7 @@
 		(end 48.965 1.95)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/SCLK")
+		(net "SCLK")
 		(uuid "c7585f40-767e-4bbb-b39b-43fe9b208c65")
 	)
 	(segment
@@ -39371,7 +39371,7 @@
 		(end 49.700652 15.475)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/SCLK")
+		(net "SCLK")
 		(uuid "cf8a8cc2-9ef0-42a5-9527-d7143c9cf2f0")
 	)
 	(segment
@@ -39379,7 +39379,7 @@
 		(end 50.725 18.3)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/SCLK")
+		(net "SCLK")
 		(uuid "de0e6e13-0f2d-4278-9cc6-2f0c9a47ed1f")
 	)
 	(segment
@@ -39387,7 +39387,7 @@
 		(end 17.975 30.275)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/SCLK")
+		(net "SCLK")
 		(uuid "e78c5fd8-88cf-492c-952e-15a576088d4c")
 	)
 	(segment
@@ -39395,7 +39395,7 @@
 		(end 37.725 24.15)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/SCLK")
+		(net "SCLK")
 		(uuid "ea783f8a-697e-47fe-bd2f-7c7f3a8854e0")
 	)
 	(segment
@@ -39403,7 +39403,7 @@
 		(end 48.9325 16.5075)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/SCLK")
+		(net "SCLK")
 		(uuid "f98c20fb-34af-488b-b265-3eee239d9d21")
 	)
 	(segment
@@ -39411,7 +39411,7 @@
 		(end 46.4 15.475)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/SCLK")
+		(net "SCLK")
 		(uuid "fa97f11a-f5a0-4d85-81d2-959144e8590c")
 	)
 	(segment
@@ -39419,7 +39419,7 @@
 		(end 44.895 7.22)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/SCLK")
+		(net "SCLK")
 		(uuid "fdd50467-43e2-4e74-a97e-61463f616dee")
 	)
 	(via
@@ -39437,7 +39437,7 @@
 			(back no)
 		)
 		(filling no)
-		(net "/SCLK")
+		(net "SCLK")
 		(uuid "3945f5e3-5c0f-47a6-8518-e1211f5c839d")
 	)
 	(via
@@ -39455,7 +39455,7 @@
 			(back no)
 		)
 		(filling no)
-		(net "/SCLK")
+		(net "SCLK")
 		(uuid "498e701b-481e-418c-857d-56e6de1251c8")
 	)
 	(via
@@ -39473,7 +39473,7 @@
 			(back no)
 		)
 		(filling no)
-		(net "/SCLK")
+		(net "SCLK")
 		(uuid "4fa92929-ccbc-429f-91dc-b77e0e575f49")
 	)
 	(via
@@ -39491,7 +39491,7 @@
 			(back no)
 		)
 		(filling no)
-		(net "/SCLK")
+		(net "SCLK")
 		(uuid "bb9294b2-f737-4d94-935f-e750157b5a72")
 	)
 	(via
@@ -39509,7 +39509,7 @@
 			(back no)
 		)
 		(filling no)
-		(net "/SCLK")
+		(net "SCLK")
 		(uuid "e45f5897-02b7-4dcd-8f65-610e1e67a3fb")
 	)
 	(segment
@@ -39517,7 +39517,7 @@
 		(end 37.663207 30.211793)
 		(width 0.2)
 		(layer "In1.Cu")
-		(net "/SCLK")
+		(net "SCLK")
 		(uuid "0d8db52c-9a07-4d6b-b46a-e6ba05efe1cf")
 	)
 	(segment
@@ -39525,7 +39525,7 @@
 		(end 60.325 25.8)
 		(width 0.2)
 		(layer "In1.Cu")
-		(net "/SCLK")
+		(net "SCLK")
 		(uuid "0df93770-9448-47d9-9fcc-709c15ddd275")
 	)
 	(segment
@@ -39533,7 +39533,7 @@
 		(end 26.125 31.7)
 		(width 0.2)
 		(layer "In1.Cu")
-		(net "/SCLK")
+		(net "SCLK")
 		(uuid "13b0dc27-f1ba-48a6-b0b6-dd06a4bb1a61")
 	)
 	(segment
@@ -39541,7 +39541,7 @@
 		(end 22.060436 35.764564)
 		(width 0.2)
 		(layer "In1.Cu")
-		(net "/SCLK")
+		(net "SCLK")
 		(uuid "1829c71c-8461-4e75-8f1f-00a8264fb900")
 	)
 	(segment
@@ -39549,7 +39549,7 @@
 		(end 31.175 31.7)
 		(width 0.2)
 		(layer "In1.Cu")
-		(net "/SCLK")
+		(net "SCLK")
 		(uuid "1bb51a04-051a-4e1e-8724-bf21692e7c6d")
 	)
 	(segment
@@ -39557,7 +39557,7 @@
 		(end 34.85 33.675)
 		(width 0.2)
 		(layer "In1.Cu")
-		(net "/SCLK")
+		(net "SCLK")
 		(uuid "2416da75-a7ac-4fd3-aca8-128002cbd474")
 	)
 	(segment
@@ -39565,7 +39565,7 @@
 		(end 51.500057 18.349943)
 		(width 0.2)
 		(layer "In1.Cu")
-		(net "/SCLK")
+		(net "SCLK")
 		(uuid "43f2bfa6-d6dd-4501-8361-37cd2573183f")
 	)
 	(segment
@@ -39573,7 +39573,7 @@
 		(end 37.725 29.45)
 		(width 0.2)
 		(layer "In1.Cu")
-		(net "/SCLK")
+		(net "SCLK")
 		(uuid "448c173c-646f-42ed-9c38-fe70a6426b4d")
 	)
 	(segment
@@ -39581,7 +39581,7 @@
 		(end 37.775 29.5)
 		(width 0.2)
 		(layer "In1.Cu")
-		(net "/SCLK")
+		(net "SCLK")
 		(uuid "56be1aea-ee21-456b-8336-cac5d94bae2d")
 	)
 	(segment
@@ -39589,7 +39589,7 @@
 		(end 53.575 19.05)
 		(width 0.2)
 		(layer "In1.Cu")
-		(net "/SCLK")
+		(net "SCLK")
 		(uuid "864fad5c-cad1-4bf2-876c-3afb8744be83")
 	)
 	(segment
@@ -39597,7 +39597,7 @@
 		(end 37.125 31.4)
 		(width 0.2)
 		(layer "In1.Cu")
-		(net "/SCLK")
+		(net "SCLK")
 		(uuid "89359dc5-61bc-46a1-924d-c4348eb6e289")
 	)
 	(segment
@@ -39605,7 +39605,7 @@
 		(end 33.15 33.675)
 		(width 0.2)
 		(layer "In1.Cu")
-		(net "/SCLK")
+		(net "SCLK")
 		(uuid "8fd220f7-0149-40c5-8603-fc63549c1d52")
 	)
 	(segment
@@ -39613,7 +39613,7 @@
 		(end 37.775 30.211793)
 		(width 0.2)
 		(layer "In1.Cu")
-		(net "/SCLK")
+		(net "SCLK")
 		(uuid "9ade655e-5b4c-4a67-81ae-410742b78662")
 	)
 	(segment
@@ -39621,7 +39621,7 @@
 		(end 51.9 19.05)
 		(width 0.2)
 		(layer "In1.Cu")
-		(net "/SCLK")
+		(net "SCLK")
 		(uuid "a47fe4c3-6dc0-4cfe-8046-ece4781777a2")
 	)
 	(segment
@@ -39629,7 +39629,7 @@
 		(end 39.236737 30.211793)
 		(width 0.2)
 		(layer "In1.Cu")
-		(net "/SCLK")
+		(net "SCLK")
 		(uuid "c2acc27d-c7ff-48ef-a8ba-944472e80dcb")
 	)
 	(segment
@@ -39637,7 +39637,7 @@
 		(end 51.35 18.5)
 		(width 0.2)
 		(layer "In1.Cu")
-		(net "/SCLK")
+		(net "SCLK")
 		(uuid "c4d60df2-4667-4e9d-8b15-80612cf8c7a6")
 	)
 	(segment
@@ -39645,7 +39645,7 @@
 		(end 37.775 30.211793)
 		(width 0.2)
 		(layer "In1.Cu")
-		(net "/SCLK")
+		(net "SCLK")
 		(uuid "cd81f9f5-3a14-45f5-81bb-01301ab7f397")
 	)
 	(segment
@@ -39653,7 +39653,7 @@
 		(end 51.500057 18.3)
 		(width 0.2)
 		(layer "In1.Cu")
-		(net "/SCLK")
+		(net "SCLK")
 		(uuid "d9d5e62e-fbee-4c41-91db-090efa16e407")
 	)
 	(segment
@@ -39661,7 +39661,7 @@
 		(end 37.125 30.75)
 		(width 0.2)
 		(layer "In1.Cu")
-		(net "/SCLK")
+		(net "SCLK")
 		(uuid "f9fdc927-e794-43b7-a074-363ceb84a54f")
 	)
 	(segment
@@ -39669,7 +39669,7 @@
 		(end 37.2 5.6)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/MOSI")
+		(net "MOSI")
 		(uuid "1b0f3dab-07a7-4475-8e5a-f716ea1bb6ba")
 	)
 	(segment
@@ -39677,7 +39677,7 @@
 		(end 17.975 29.775)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/MOSI")
+		(net "MOSI")
 		(uuid "1d735f55-5320-47de-b702-9b6a20fb0162")
 	)
 	(segment
@@ -39685,7 +39685,7 @@
 		(end 50.235 1.95)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/MOSI")
+		(net "MOSI")
 		(uuid "1de3bf5c-ab88-4d70-9c1f-4513fb2d8350")
 	)
 	(segment
@@ -39693,7 +39693,7 @@
 		(end 19.14045 32.68455)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/MOSI")
+		(net "MOSI")
 		(uuid "23783d37-bbf5-4391-869c-680ed4c53e83")
 	)
 	(segment
@@ -39701,7 +39701,7 @@
 		(end 50.725 15.99)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/MOSI")
+		(net "MOSI")
 		(uuid "280a9b10-aff5-4a11-9674-c0b443eaaef2")
 	)
 	(segment
@@ -39709,7 +39709,7 @@
 		(end 19.14045 32.68455)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/MOSI")
+		(net "MOSI")
 		(uuid "29c548c3-148a-424b-a724-e138596e2d66")
 	)
 	(segment
@@ -39717,7 +39717,7 @@
 		(end 16.706471 29.775)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/MOSI")
+		(net "MOSI")
 		(uuid "31bb8067-461c-44b0-b8d2-ee1c2dc162c1")
 	)
 	(segment
@@ -39725,7 +39725,7 @@
 		(end 23.55 1.65)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/MOSI")
+		(net "MOSI")
 		(uuid "31f8be2e-9152-46a9-8d6d-a00f429c827c")
 	)
 	(segment
@@ -39733,7 +39733,7 @@
 		(end 39.2 32.338)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/MOSI")
+		(net "MOSI")
 		(uuid "44550ec3-d740-4de4-986d-c2a8765f5ae8")
 	)
 	(segment
@@ -39741,7 +39741,7 @@
 		(end 39.2 34.385)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/MOSI")
+		(net "MOSI")
 		(uuid "5016c4b5-f647-4570-812b-ef3303b99191")
 	)
 	(segment
@@ -39749,7 +39749,7 @@
 		(end 50.25 1.965)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/MOSI")
+		(net "MOSI")
 		(uuid "509013f5-5128-44a5-acd7-81bafa3bc5db")
 	)
 	(segment
@@ -39757,7 +39757,7 @@
 		(end 17.963665 31.226335)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/MOSI")
+		(net "MOSI")
 		(uuid "5793c09a-0bbc-4ebe-862d-6357f4be6fa3")
 	)
 	(segment
@@ -39765,7 +39765,7 @@
 		(end 20.34045 33.88455)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/MOSI")
+		(net "MOSI")
 		(uuid "6435ee7a-e31f-41c1-a910-83d8aea8f99f")
 	)
 	(segment
@@ -39773,7 +39773,7 @@
 		(end 22.688235 36.936762)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/MOSI")
+		(net "MOSI")
 		(uuid "68c71164-9786-43ba-aeb9-76baeee4e2db")
 	)
 	(segment
@@ -39781,7 +39781,7 @@
 		(end 20.34245 33.88455)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/MOSI")
+		(net "MOSI")
 		(uuid "7a5f4abb-30f2-404e-bfb1-314b510b1340")
 	)
 	(segment
@@ -39789,7 +39789,7 @@
 		(end 61.3 28.2)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/MOSI")
+		(net "MOSI")
 		(uuid "9c8d08eb-6cd9-4a9f-832a-e876a4fa851f")
 	)
 	(segment
@@ -39797,7 +39797,7 @@
 		(end 50.7275 15.9875)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/MOSI")
+		(net "MOSI")
 		(uuid "a8b36a3c-58b8-4079-a515-54deb7b9184d")
 	)
 	(segment
@@ -39805,7 +39805,7 @@
 		(end 37.145 5.545)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/MOSI")
+		(net "MOSI")
 		(uuid "b9faad69-0145-4b30-a908-090c607508af")
 	)
 	(segment
@@ -39813,7 +39813,7 @@
 		(end 60.825 29.4)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/MOSI")
+		(net "MOSI")
 		(uuid "c07fae82-5a67-48df-84ae-e6a811308fb1")
 	)
 	(segment
@@ -39821,7 +39821,7 @@
 		(end 17.975 31.23767)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/MOSI")
+		(net "MOSI")
 		(uuid "d1b9ddce-9649-41ab-a1aa-441a6eb0d0d8")
 	)
 	(segment
@@ -39829,7 +39829,7 @@
 		(end 39.01 34.575)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/MOSI")
+		(net "MOSI")
 		(uuid "d7a1f2ee-b879-4f9a-ac27-9296c7d6b6a8")
 	)
 	(segment
@@ -39837,7 +39837,7 @@
 		(end 61.25 28.25)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/MOSI")
+		(net "MOSI")
 		(uuid "f0da6470-b7c1-4085-91e1-cf1ff1c06ed5")
 	)
 	(segment
@@ -39845,7 +39845,7 @@
 		(end 23.605 1.705)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/MOSI")
+		(net "MOSI")
 		(uuid "f626cdad-6554-4004-a5ba-9841e1eaf3a1")
 	)
 	(segment
@@ -39853,7 +39853,7 @@
 		(end 61.25 28.975)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/MOSI")
+		(net "MOSI")
 		(uuid "f6279c52-224b-4e76-a041-d12de719bbad")
 	)
 	(segment
@@ -39861,7 +39861,7 @@
 		(end 22.688235 36.230335)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/MOSI")
+		(net "MOSI")
 		(uuid "ff6f8d97-135a-489a-ad0d-4620e0d0eaad")
 	)
 	(via
@@ -39879,7 +39879,7 @@
 			(back no)
 		)
 		(filling no)
-		(net "/MOSI")
+		(net "MOSI")
 		(uuid "066c13db-a400-43f3-b1de-00d9d25e6252")
 	)
 	(via
@@ -39897,7 +39897,7 @@
 			(back no)
 		)
 		(filling no)
-		(net "/MOSI")
+		(net "MOSI")
 		(uuid "0c4987f2-d00d-4f05-87a1-d04fb15b3bc5")
 	)
 	(via
@@ -39915,7 +39915,7 @@
 			(back no)
 		)
 		(filling no)
-		(net "/MOSI")
+		(net "MOSI")
 		(uuid "44506dd1-308b-408b-b6b4-2b07c54c5030")
 	)
 	(via
@@ -39933,7 +39933,7 @@
 			(back no)
 		)
 		(filling no)
-		(net "/MOSI")
+		(net "MOSI")
 		(uuid "45b41fff-a8fb-4970-b7f9-34469fc58939")
 	)
 	(via
@@ -39951,7 +39951,7 @@
 			(back no)
 		)
 		(filling no)
-		(net "/MOSI")
+		(net "MOSI")
 		(uuid "52c229bb-66c0-4588-be1e-1184013d0019")
 	)
 	(via
@@ -39969,7 +39969,7 @@
 			(back no)
 		)
 		(filling no)
-		(net "/MOSI")
+		(net "MOSI")
 		(uuid "5e6921a3-4085-4218-b75c-a0a8050cf665")
 	)
 	(via
@@ -39987,7 +39987,7 @@
 			(back no)
 		)
 		(filling no)
-		(net "/MOSI")
+		(net "MOSI")
 		(uuid "bb6cb9b4-c99c-46e0-b9ad-85b26cffe8d5")
 	)
 	(via
@@ -40005,7 +40005,7 @@
 			(back no)
 		)
 		(filling no)
-		(net "/MOSI")
+		(net "MOSI")
 		(uuid "f34fbaff-0932-4994-8ae4-0324cd3fe391")
 	)
 	(segment
@@ -40013,7 +40013,7 @@
 		(end 39.175 3.625)
 		(width 0.2)
 		(layer "B.Cu")
-		(net "/MOSI")
+		(net "MOSI")
 		(uuid "094a7d66-67de-43db-94a6-33f5ea277e54")
 	)
 	(segment
@@ -40021,7 +40021,7 @@
 		(end 50.225 3.525)
 		(width 0.2)
 		(layer "B.Cu")
-		(net "/MOSI")
+		(net "MOSI")
 		(uuid "0b283939-3905-4493-a388-5ad6f959ae39")
 	)
 	(segment
@@ -40029,7 +40029,7 @@
 		(end 37.2 5.6)
 		(width 0.2)
 		(layer "B.Cu")
-		(net "/MOSI")
+		(net "MOSI")
 		(uuid "207a10de-1995-4ac1-983a-14ffc3ad3b65")
 	)
 	(segment
@@ -40037,7 +40037,7 @@
 		(end 50.1 17.5)
 		(width 0.2)
 		(layer "B.Cu")
-		(net "/MOSI")
+		(net "MOSI")
 		(uuid "3b01b94d-0240-4de8-92a9-9d9dfab7d5cf")
 	)
 	(segment
@@ -40045,7 +40045,7 @@
 		(end 50.725 4.925)
 		(width 0.2)
 		(layer "B.Cu")
-		(net "/MOSI")
+		(net "MOSI")
 		(uuid "4681160b-7b92-4d29-81b0-ae309c5ccb02")
 	)
 	(segment
@@ -40053,7 +40053,7 @@
 		(end 16.444728 30.036743)
 		(width 0.2)
 		(layer "B.Cu")
-		(net "/MOSI")
+		(net "MOSI")
 		(uuid "469f5fab-9f11-409f-85ff-e99ebfef84dc")
 	)
 	(segment
@@ -40061,7 +40061,7 @@
 		(end 50.125 3.625)
 		(width 0.2)
 		(layer "B.Cu")
-		(net "/MOSI")
+		(net "MOSI")
 		(uuid "4b62a7b5-d133-4e95-91f0-b92dea47dc7b")
 	)
 	(segment
@@ -40069,7 +40069,7 @@
 		(end 25.455 3.625)
 		(width 0.2)
 		(layer "B.Cu")
-		(net "/MOSI")
+		(net "MOSI")
 		(uuid "5fa3456e-cc87-4ce9-aee5-95d97086c13e")
 	)
 	(segment
@@ -40077,7 +40077,7 @@
 		(end 17.42 30.67)
 		(width 0.2)
 		(layer "B.Cu")
-		(net "/MOSI")
+		(net "MOSI")
 		(uuid "7fbf04a2-67a9-4a64-9091-46d67ee9119c")
 	)
 	(segment
@@ -40085,7 +40085,7 @@
 		(end 50.725 16.875)
 		(width 0.2)
 		(layer "B.Cu")
-		(net "/MOSI")
+		(net "MOSI")
 		(uuid "82a7ce1b-4aec-4c53-a31c-b9900ec40165")
 	)
 	(segment
@@ -40093,7 +40093,7 @@
 		(end 50.475 4.675)
 		(width 0.2)
 		(layer "B.Cu")
-		(net "/MOSI")
+		(net "MOSI")
 		(uuid "8568b166-d018-4f03-b022-a2f362d8d6d0")
 	)
 	(segment
@@ -40101,7 +40101,7 @@
 		(end 39.925 3.625)
 		(width 0.2)
 		(layer "B.Cu")
-		(net "/MOSI")
+		(net "MOSI")
 		(uuid "9091a328-dd52-4331-9daa-bf0a0d09ec26")
 	)
 	(segment
@@ -40109,7 +40109,7 @@
 		(end 50.225 4.425)
 		(width 0.2)
 		(layer "B.Cu")
-		(net "/MOSI")
+		(net "MOSI")
 		(uuid "923b761f-0dcc-4725-8f75-65f7a6074c69")
 	)
 	(segment
@@ -40117,7 +40117,7 @@
 		(end 50.25 3.5)
 		(width 0.2)
 		(layer "B.Cu")
-		(net "/MOSI")
+		(net "MOSI")
 		(uuid "a792c6d7-2bee-4cb4-b2c3-c90a2047f5fc")
 	)
 	(segment
@@ -40125,7 +40125,7 @@
 		(end 50.225 3.875)
 		(width 0.2)
 		(layer "B.Cu")
-		(net "/MOSI")
+		(net "MOSI")
 		(uuid "b5784850-fd89-4f10-bb0d-a2c10c7d99b0")
 	)
 	(segment
@@ -40133,7 +40133,7 @@
 		(end 23.605 5.475)
 		(width 0.2)
 		(layer "B.Cu")
-		(net "/MOSI")
+		(net "MOSI")
 		(uuid "c38d000d-9b35-4d2d-aeed-594164ab4cf9")
 	)
 	(segment
@@ -40141,7 +40141,7 @@
 		(end 16.786743 30.036743)
 		(width 0.2)
 		(layer "B.Cu")
-		(net "/MOSI")
+		(net "MOSI")
 		(uuid "ce422ef0-fa0a-4b31-a7b6-fde258869f8d")
 	)
 	(segment
@@ -40149,7 +40149,7 @@
 		(end 17.42 30.68267)
 		(width 0.2)
 		(layer "B.Cu")
-		(net "/MOSI")
+		(net "MOSI")
 		(uuid "fe1a5f53-ea31-435c-ab76-1cf7b1e97436")
 	)
 	(segment
@@ -40157,7 +40157,7 @@
 		(end 23.8365 37.662973)
 		(width 0.2)
 		(layer "In1.Cu")
-		(net "/MOSI")
+		(net "MOSI")
 		(uuid "0b56618b-2d8f-48e9-ab75-3bed1ee4b4cb")
 	)
 	(segment
@@ -40165,7 +40165,7 @@
 		(end 27.560343 36.264715)
 		(width 0.2)
 		(layer "In1.Cu")
-		(net "/MOSI")
+		(net "MOSI")
 		(uuid "10d849b7-2d78-4e26-84ef-bed4604f88c7")
 	)
 	(segment
@@ -40173,7 +40173,7 @@
 		(end 52.876 22.825943)
 		(width 0.2)
 		(layer "In1.Cu")
-		(net "/MOSI")
+		(net "MOSI")
 		(uuid "1885628c-b580-4695-a7f4-4346a9598c5e")
 	)
 	(segment
@@ -40181,7 +40181,7 @@
 		(end 50.56645 17.03355)
 		(width 0.2)
 		(layer "In1.Cu")
-		(net "/MOSI")
+		(net "MOSI")
 		(uuid "1aba34e1-e029-4602-9a9f-9110ebf68f16")
 	)
 	(segment
@@ -40189,7 +40189,7 @@
 		(end 40.075 25.55)
 		(width 0.2)
 		(layer "In1.Cu")
-		(net "/MOSI")
+		(net "MOSI")
 		(uuid "268334cf-8810-4a22-95e8-c506c6b8f0e0")
 	)
 	(segment
@@ -40197,7 +40197,7 @@
 		(end 52.876 20.076057)
 		(width 0.2)
 		(layer "In1.Cu")
-		(net "/MOSI")
+		(net "MOSI")
 		(uuid "2891953b-8346-4a39-af64-ff078bc269d5")
 	)
 	(segment
@@ -40205,7 +40205,7 @@
 		(end 23.8365 37.588557)
 		(width 0.2)
 		(layer "In1.Cu")
-		(net "/MOSI")
+		(net "MOSI")
 		(uuid "475cb11a-5d5b-4a71-8a18-ad1121cd7840")
 	)
 	(segment
@@ -40213,7 +40213,7 @@
 		(end 52.250943 19.451)
 		(width 0.2)
 		(layer "In1.Cu")
-		(net "/MOSI")
+		(net "MOSI")
 		(uuid "4d60d80f-e756-4458-8c3e-0d9e0ba612f9")
 	)
 	(segment
@@ -40221,7 +40221,7 @@
 		(end 25.234758 36.264715)
 		(width 0.2)
 		(layer "In1.Cu")
-		(net "/MOSI")
+		(net "MOSI")
 		(uuid "59d10aaa-8a4f-4009-bd82-1bc1cffa1b62")
 	)
 	(segment
@@ -40229,7 +40229,7 @@
 		(end 50.1 18.525)
 		(width 0.2)
 		(layer "In1.Cu")
-		(net "/MOSI")
+		(net "MOSI")
 		(uuid "606632fb-810f-412d-b6c2-2cedea0e321c")
 	)
 	(segment
@@ -40237,7 +40237,7 @@
 		(end 51.026 19.451)
 		(width 0.2)
 		(layer "In1.Cu")
-		(net "/MOSI")
+		(net "MOSI")
 		(uuid "79729927-29a0-46fe-abee-eb021f6ac845")
 	)
 	(segment
@@ -40245,7 +40245,7 @@
 		(end 38.6 34.575)
 		(width 0.2)
 		(layer "In1.Cu")
-		(net "/MOSI")
+		(net "MOSI")
 		(uuid "9dd384ae-9c85-4d6c-8991-25cf2c603e88")
 	)
 	(segment
@@ -40253,7 +40253,7 @@
 		(end 28.601058 35.224)
 		(width 0.2)
 		(layer "In1.Cu")
-		(net "/MOSI")
+		(net "MOSI")
 		(uuid "b97d9368-9111-4683-a86d-ab2eba7f0042")
 	)
 	(segment
@@ -40261,7 +40261,7 @@
 		(end 38.6 31.9579)
 		(width 0.2)
 		(layer "In1.Cu")
-		(net "/MOSI")
+		(net "MOSI")
 		(uuid "c07adf7f-f635-4e23-82b0-a0f1efd0a472")
 	)
 	(segment
@@ -40269,7 +40269,7 @@
 		(end 48.59145 17.03355)
 		(width 0.2)
 		(layer "In1.Cu")
-		(net "/MOSI")
+		(net "MOSI")
 		(uuid "c402e881-3863-4917-8cfe-af5768d2fbd8")
 	)
 	(segment
@@ -40277,7 +40277,7 @@
 		(end 40.075 30.4829)
 		(width 0.2)
 		(layer "In1.Cu")
-		(net "/MOSI")
+		(net "MOSI")
 		(uuid "c74b60c7-c27c-40f3-914e-02bc5d3db4b1")
 	)
 	(segment
@@ -40285,7 +40285,7 @@
 		(end 40.5319 25.0931)
 		(width 0.2)
 		(layer "In1.Cu")
-		(net "/MOSI")
+		(net "MOSI")
 		(uuid "cc1b301a-9e49-492a-b5d3-9dda3b5fc7f5")
 	)
 	(segment
@@ -40293,7 +40293,7 @@
 		(end 38.6 34.575)
 		(width 0.2)
 		(layer "In1.Cu")
-		(net "/MOSI")
+		(net "MOSI")
 		(uuid "d28bf945-9148-428a-8ed5-7b0e1c1ba3d3")
 	)
 	(segment
@@ -40301,7 +40301,7 @@
 		(end 31.15 35.224)
 		(width 0.2)
 		(layer "In1.Cu")
-		(net "/MOSI")
+		(net "MOSI")
 		(uuid "dcca9715-7a69-4188-962b-36d0bf37476d")
 	)
 	(segment
@@ -40309,7 +40309,7 @@
 		(end 24.188557 37.2365)
 		(width 0.2)
 		(layer "In1.Cu")
-		(net "/MOSI")
+		(net "MOSI")
 		(uuid "dd28b8a4-8b7e-4ffe-a619-22b274348b8b")
 	)
 	(segment
@@ -40317,7 +40317,7 @@
 		(end 58.250057 28.2)
 		(width 0.2)
 		(layer "In1.Cu")
-		(net "/MOSI")
+		(net "MOSI")
 		(uuid "de97a0ef-2c60-4bea-a8e4-eb686786d9c4")
 	)
 	(segment
@@ -40325,7 +40325,7 @@
 		(end 50.725 16.875)
 		(width 0.2)
 		(layer "In1.Cu")
-		(net "/MOSI")
+		(net "MOSI")
 		(uuid "e1718a75-3ea3-4342-a5d9-86837345a53a")
 	)
 	(segment
@@ -40333,7 +40333,7 @@
 		(end 24.262973 37.2365)
 		(width 0.2)
 		(layer "In1.Cu")
-		(net "/MOSI")
+		(net "MOSI")
 		(uuid "eefde89d-1a92-4b08-865c-01d6dc851eb4")
 	)
 	(segment
@@ -40341,7 +40341,7 @@
 		(end 31.799 34.575)
 		(width 0.2)
 		(layer "In1.Cu")
-		(net "/MOSI")
+		(net "MOSI")
 		(uuid "f9809fd8-965c-42a0-8cb9-8e39114113cc")
 	)
 	(segment
