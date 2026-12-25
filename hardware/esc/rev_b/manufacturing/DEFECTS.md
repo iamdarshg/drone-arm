@@ -14,7 +14,22 @@ The project's own netclasses already encode this: `HIGH_CURRENT` = 1.50 mm,
 `BEC_15A` = 2.42 mm, and 54 nets are correctly patterned to `HIGH_CURRENT`
 (all six motors' PHASE_A/B/C, BATP, BATN, BATP_IN, SHA/SHB/SHC_I).
 
-## DEFECT: the /5V BEC rail cannot carry 15 A
+## DEFECT: the /5V BEC rail is largely UNROUTED (a subset of the 499)
+
+Follow-up measurement changed the diagnosis. It is not merely under-width:
+
+| point | net | position |
+|---|---|---|
+| BEC switch-node inductor L701, output pad | `/5V` | (145.7, 128.5) |
+| bulk output cap C101, pad 1 | `/5V` | (144.1, 143.9) |
+
+There is **no `/5V` copper at all inside the BEC output area** - zero tracks and
+zero vias with a midpoint in x>118, y>108. So the 15 A output of the BEC is not
+connected to its own output capacitor. That is one of the 499 unconnected items,
+not a width problem.
+
+The width figures below still describe the /5V distribution that does exist, and
+they are worth recording because they set the target once routing lands.
 
 This is the finding Darsh's "hand-route the high-current traces" instinct led to.
 
